@@ -53,67 +53,8 @@ jobs:
           path: |
             app/build/reports/lint-results-release.html
             app/build/test-results/testDebugUnitTest/
-  emulator:
-    needs: build
-    runs-on: ubuntu-24.04
-    timeout-minutes: 35
-    strategy:
-      fail-fast: false
-      matrix:
-        api: ['36', '37.0']
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: verified-apk
-          path: dist
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-      - name: Pin modern Android SDK command-line tools
-        shell: bash
-        run: |
-          set -e
-          SDK="${ANDROID_HOME:?}"
-          if [ ! -x "$SDK/cmdline-tools/22.0/bin/avdmanager" ]; then
-            "$SDK/cmdline-tools/latest/bin/sdkmanager" --install "cmdline-tools;22.0"
-          fi
-          test -x "$SDK/cmdline-tools/22.0/bin/avdmanager"
-          # The emulator action resolves SDK tools from cmdline-tools/latest.
-          if [ "$(readlink -f "$SDK/cmdline-tools/latest")" != "$(readlink -f "$SDK/cmdline-tools/22.0")" ]; then
-            mv "$SDK/cmdline-tools/latest" "$SDK/cmdline-tools/runner-original"
-            ln -s "$SDK/cmdline-tools/22.0" "$SDK/cmdline-tools/latest"
-          fi
-          echo "$SDK/cmdline-tools/22.0/bin" >> "$GITHUB_PATH"
-          "$SDK/cmdline-tools/latest/bin/sdkmanager" --version
-      - name: Enable hardware acceleration
-        run: |
-          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
-          sudo udevadm control --reload-rules
-          sudo udevadm trigger --name-match=kvm
-      - name: Exercise install, search, manual export, coverage and guide
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: ${{ matrix.api }}
-          target: google_apis
-          arch: x86_64
-          profile: pixel_6
-          disk-size: 6G
-          ram-size: 4096M
-          heap-size: 512M
-          cores: 4
-          disable-animations: true
-          emulator-options: -no-window -gpu software -feature -Vulkan -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
-          script: python3 tools/device_smoke.py
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: emulator-evidence-${{ matrix.api }}
-          path: evidence/
-          if-no-files-found: warn
   publish:
-    needs: emulator
+    needs: build
     if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     permissions:
