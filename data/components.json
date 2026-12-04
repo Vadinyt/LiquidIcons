@@ -1771,6 +1771,10 @@
   "discord",
   "Previously verified Valenced client activity; Discord client artwork"
  ],
+ "app.valenced/com.discord.main.MainBlush": [
+  "discord",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "app.vanadium.browser/com.google.android.apps.chrome.Main": [
   "google_chrome",
   "lawnicons"
@@ -13155,6 +13159,10 @@
   "sketchware",
   "lawnicons"
  ],
+ "com.best.deskclock/com.best.deskclock.DeskClock": [
+  "generic_clock",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "com.bestweatherfor.bibleoffline_pt_mulher/com.bestweatherfor.bibleoffline_pt_ra.bibleoffline.splash.Splash": [
   "generic_bible",
   "lawnicons"
@@ -17631,6 +17639,10 @@
   "just_eat",
   "lawnicons"
  ],
+ "com.deliveroo.orderapp/com.deliveroo.orderapp.appicon.default": [
+  "custom_deliveroo",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "com.delphicoder.flud.paid/com.delphicoder.flud.MainActivity": [
   "flud",
   "lawnicons"
@@ -18958,6 +18970,10 @@
  "com.drdisagree.colorblendr/com.drdisagree.colorblendr.ui.activities.SplashActivity": [
   "colorblendr",
   "lawnicons"
+ ],
+ "com.drdisagree.glasslayer/com.drdisagree.glasslayer.ui.main.MainActivity": [
+  "custom_glass_layer",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "com.drdisagree.iconify.debug/com.drdisagree.iconify.SplashActivity": [
   "iconify",
@@ -25455,6 +25471,10 @@
   "generic_dialer",
   "lawnicons"
  ],
+ "com.grice.files/com.grice.mobile.ui.MobileActivity": [
+  "generic_files",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "com.gridpop.isleofarrowsandroid/com.unity3d.player.UnityPlayerActivity": [
   "isle_of_arrows",
   "lawnicons"
@@ -26786,6 +26806,10 @@
  "com.htetznaing.zfile/com.htetznaing.zfile.ui.MainActivity": [
   "generic_files",
   "lawnicons"
+ ],
+ "com.htetznaing.zfont2/com.htetz.zfontcompose.MainActivity": [
+  "custom_zfont3",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "com.htinns/com.huazhu.loading.LoadingActivity": [
   "huazhuhui",
@@ -28603,6 +28627,10 @@
   "fifteen",
   "lawnicons"
  ],
+ "com.italiano.iglass/com.italiano.iglass.MainActivity": [
+  "custom_iglass_icons",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "com.italiano.pureessence/com.italiano.pureessence.MainActivity": [
   "pure_essence_icons",
   "lawnicons"
@@ -29766,6 +29794,10 @@
  "com.kanopy/com.kanopy.RootTabbarActivity": [
   "kanopy",
   "lawnicons"
+ ],
+ "com.kanout.mawaqit/com.kanout.mawaqit.MainActivity": [
+  "custom_mawaqit",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "com.kantoninternet.customer/com.kantoninternet.customer.MainActivity": [
   "kanton_internet",
@@ -42263,6 +42295,10 @@
   "baba",
   "lawnicons"
  ],
+ "com.rawcam.app/com.rawcam.app.ui.MainActivity": [
+  "custom_native_camera",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "com.rayark.cytus2/com.google.firebase.MessagingUnityPlayerActivity": [
   "cytus_ii",
   "lawnicons"
@@ -43135,6 +43171,10 @@
   "roole_map",
   "lawnicons"
  ],
+ "com.rootapp.mobile/com.rootapp.mobile.MainActivity": [
+  "custom_root_chat",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "com.rootify.emptyfoldercleaner/com.rootify.emptyfoldercleaner.MainActivity": [
   "empty_folder_cleaner",
   "lawnicons"
@@ -43378,6 +43418,10 @@
  "com.s.antivirus/com.avast.android.one.base.ui.main.MainActivity": [
   "avg_antivirus",
   "lawnicons"
+ ],
+ "com.s23hype.iosvolume/com.s23hype.iosvolume.MainActivity": [
+  "custom_ios_volume",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "com.s2apps.game2048/com.s2apps.game2048.MainActivity": [
   "_2048",
@@ -44666,6 +44710,10 @@
  "com.sec.android.daemonapp/com.sec.android.daemonapp.app.MainActivity": [
   "samsung_weather",
   "lawnicons"
+ ],
+ "com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity": [
+  "custom_smart_switch",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity": [
   "generic_gallery",
@@ -54463,6 +54511,10 @@
   "frost_vasttrafik",
   "frost"
  ],
+ "com.vagujhelyigergely.calculatorm3/com.vagujhelyigergely.calculatorm3.MainActivity": [
+  "generic_calculator_minus_multi_plus_equal",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "com.vaibhavkalpe.android.khatabook/com.khatabook.bahikhata.app.main.activities.MainActivity": [
   "khatabook",
   "lawnicons"
@@ -57362,6 +57414,10 @@
  "com.wujiyun.scrcpy.pro/org.las2mile.scrcpy.MainActivity": [
   "scrcpy",
   "lawnicons"
+ ],
+ "com.wuliang.xapkinstaller/com.wuliang.xapkinstaller.ui.splash.SplashActivity": [
+  "custom_xapk_installer",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "com.wunderkinder.wunderlistandroid/com.wunderkinder.wunderlistandroid.activity.WLMainFragmentActivity": [
   "frost_wunderlist",
@@ -61403,6 +61459,10 @@
   "starlight_alt_3",
   "lawnicons"
  ],
+ "dev.android.dynamicisland.s23lab/dev.android.dynamicisland.settings.SettingsActivity": [
+  "custom_iisland",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "dev.animeplay.app/dev.animeplay.app.SplashActivity": [
   "generic_player",
   "lawnicons"
@@ -61607,6 +61667,26 @@
   "firebase_app_tester",
   "lawnicons"
  ],
+ "dev.flexy.bezelpop/dev.flexy.bezelpop.SettingsActivity": [
+  "custom_bezel_pop",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
+ "dev.flexy.controlcenter/dev.flexy.controlcenter.SettingsActivity": [
+  "custom_control_center",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
+ "dev.flexy.pixelstatusicons/dev.flexy.pixelstatusicons.SettingsActivity": [
+  "custom_ios_status_bar",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
+ "dev.flexy.searchpill/dev.flexy.searchpill.SettingsRestartX": [
+  "custom_search_pill",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
+ "dev.flexy.weathertile/dev.flexy.weathertile.SettingsActivity": [
+  "custom_weather_tile",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "dev.glare.kwgt.app/com.example.novel.MainActivity": [
   "glare_kwgt",
   "lawnicons"
@@ -61662,6 +61742,10 @@
  "dev.legacy.eden_emulator/org.yuzu.yuzu_emu.ui.main.MainActivity": [
   "eden",
   "lawnicons"
+ ],
+ "dev.lelonio.square/dev.lelonio.square.ui.MainActivity": [
+  "custom_square",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "dev.leonlatsch.photok/dev.leonlatsch.photok.MainLauncher": [
   "photok",
@@ -61803,6 +61887,10 @@
   "redact",
   "lawnicons"
  ],
+ "dev.s23hype.deletefx/dev.s23hype.deletefx.PreviewActivity": [
+  "custom_app_delete_fx",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "dev.sanmer.mrepo/dev.sanmer.mrepo.ui.activity.MainActivity": [
   "magisk_module_repo_loader",
   "lawnicons"
@@ -61934,6 +62022,10 @@
  "devsimon.recipe.newworld/devsimon.recipe.newworld.Menu": [
   "companion_for_new_world",
   "lawnicons"
+ ],
+ "df.root/df.root.MainActivity": [
+  "custom_dirtyfrag",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "dg.waifu.walls/com.pashapuma.pix.wallpapers.MainActivity": [
   "waifupx",
@@ -63175,6 +63267,10 @@
   "la_metropole",
   "lawnicons"
  ],
+ "fr.cityway.maas.leticket/com.is.android.views.MainInstantSystem": [
+  "custom_mobility",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "fr.cnaf.mobile.moncompte/fr.cnaf.mobile.moncompte.MainActivity": [
   "caf",
   "lawnicons"
@@ -63278,6 +63374,10 @@
  "fr.geovelo/fr.geovelo.views.MainActivity": [
   "geovelo",
   "lawnicons"
+ ],
+ "fr.gouv.defense.minarm.defenseplus/fr.gouv.defense.minarm.defenseplus.MainActivity": [
+  "custom_defense_plus",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "fr.gouv.etalab.mastodon/app.fedilab.android.activities.MainActivity": [
   "fedilab",
@@ -65687,6 +65787,10 @@
   "karui",
   "lawnicons"
  ],
+ "io.github.s23hype.advancedpowermenu/io.github.s23hype.advancedpowermenu.MainActivity": [
+  "custom_soft_restart",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "io.github.sadellie.sukko/io.github.sadellie.sukko.MainActivity": [
   "sukko",
   "lawnicons"
@@ -65694,6 +65798,10 @@
  "io.github.samolego.canta/io.github.samolego.canta.MainActivity": [
   "canta",
   "lawnicons"
+ ],
+ "io.github.soclear.oneuix/io.github.soclear.oneuix.MainActivity": [
+  "custom_one_ui_x",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "io.github.subhamtyagi.nightmode/io.github.subhamtyagi.nightmode.LandingPage": [
   "night_mode",
@@ -66027,6 +66135,10 @@
   "generic_grid_3x3",
   "lawnicons"
  ],
+ "io.orvex.oneui/io.orvex.oneui.settings.MainActivity": [
+  "custom_ioneui",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "io.otim.wallow/io.otim.wallow.MainActivity": [
   "wallow",
   "lawnicons"
@@ -66066,6 +66178,10 @@
  "io.realcity.mobile.bkk/io.realcity.mobile.activities.MainActivity": [
   "camera_fv_5",
   "lawnicons"
+ ],
+ "io.rootvault.glassdialer/io.rootvault.glassdialer.MainActivity": [
+  "custom_glass_dialer",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "io.samokat.timelabse/io.samokat.timelabse.MainActivity": [
   "samokat_pro",
@@ -66210,6 +66326,10 @@
  "io.yarsa.games.ludo/com.unity3d.player.UnityPlayerActivity": [
   "ludo_king",
   "lawnicons"
+ ],
+ "io.yash.meetube/com.newtube.mobile.icon.Classic": [
+  "custom_meetube",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "io.yuka.android/io.yuka.android.Main.RootActivity": [
   "yuka",
@@ -66842,6 +66962,10 @@
  "jayraavi.SoloMatch/jayraavi.SoloMatch.MainActivity": [
   "nomadtable",
   "lawnicons"
+ ],
+ "jbl.stc.com/jbl.stc.com.activity.LauncherStartActivity": [
+  "custom_jbl_headphones",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "jcutting.ghosttube/jcutting.ghosttube.MainActivity": [
   "ghosttube",
@@ -77562,6 +77686,10 @@
  "rc.appradio.android/com.radiocanada.audio.ui.main.MainActivity": [
   "ohdio",
   "lawnicons"
+ ],
+ "rc.keyboard/rc.keyboard.setup.presentation.MainActivity": [
+  "rckeyboard",
+  "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "recorder.screenrecorder.videoeditor/com.recorder.screenrecorder.home.splash.pre.PreSplashActivity": [
   "screen_recorder",

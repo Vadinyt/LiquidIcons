@@ -10019,6 +10019,8 @@
   <item drawable="li_chatgpt" />
   <item drawable="li_custom_control_center" />
   <item drawable="li_custom_deliveroo" />
+  <item drawable="li_custom_dirtyfrag" />
+  <item drawable="li_custom_defense_plus" />
   <item drawable="li_exteragram" />
   <item drawable="li_f_droid" />
   <item drawable="li_facemoji" />
@@ -10049,11 +10051,14 @@
   <item drawable="li_custom_papillon" />
   <item drawable="li_pronote" />
   <item drawable="li_quizlet" />
+  <item drawable="li_custom_root_chat" />
   <item drawable="li_custom_search_pill" />
   <item drawable="li_shizuku" />
   <item drawable="li_custom_smart_switch" />
   <item drawable="li_custom_soft_restart" />
+  <item drawable="li_custom_square" />
   <item drawable="li_termux" />
   <item drawable="li_custom_weather_tile" />
+  <item drawable="li_custom_xapk_installer" />
   <item drawable="li_custom_zfont3" />
 </resources>

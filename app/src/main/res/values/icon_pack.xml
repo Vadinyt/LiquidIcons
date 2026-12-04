@@ -10014,6 +10014,8 @@
     <item>li_chatgpt</item>
     <item>li_custom_control_center</item>
     <item>li_custom_deliveroo</item>
+    <item>li_custom_dirtyfrag</item>
+    <item>li_custom_defense_plus</item>
     <item>li_exteragram</item>
     <item>li_f_droid</item>
     <item>li_facemoji</item>
@@ -10044,12 +10046,15 @@
     <item>li_custom_papillon</item>
     <item>li_pronote</item>
     <item>li_quizlet</item>
+    <item>li_custom_root_chat</item>
     <item>li_custom_search_pill</item>
     <item>li_shizuku</item>
     <item>li_custom_smart_switch</item>
     <item>li_custom_soft_restart</item>
+    <item>li_custom_square</item>
     <item>li_termux</item>
     <item>li_custom_weather_tile</item>
+    <item>li_custom_xapk_installer</item>
     <item>li_custom_zfont3</item>
   </string-array>
 </resources>
