@@ -119,7 +119,7 @@ def output_indexes(rows, aliases, components, skipped):
         count += 1
     picker = ET.Element("resources")
     values = ET.Element("resources")
-    array = ET.SubElement(values, "string-array", name="icon_pack")
+    array = ET.SubElement(values, "string-array", name="icon_pack", translatable="false")
     catalog = []
     for slug in sorted(set(aliases.values()), key=lambda s:(category(s),rows[s]["label"].casefold(),s)):
         group = category(slug)
@@ -179,7 +179,8 @@ def main():
     folder.mkdir(exist_ok=True,parents=True)
     (ROOT/".cache/render").mkdir(exist_ok=True,parents=True)
     version=sha(Path(__file__).read_bytes()+(ROOT/"art/liquid-clear.svg").read_bytes()+(ROOT/"art/palette.json").read_bytes()+(ROOT/"tools/encoding.py").read_bytes())
-    selection=SELECTION["sample"] if args.sample else sorted(rows)
+    preferred=set(SELECTION["sample"]) | set(SELECTION["fills"])
+    selection=SELECTION["sample"] if args.sample else sorted(rows,key=lambda s:(s not in preferred,s.startswith("frost_"),s))
     jobs=[(s,rows[s],folder,version) for s in selection]
     aliases, hashes, skipped = {}, {}, {}
     with ProcessPoolExecutor(args.workers) as pool:

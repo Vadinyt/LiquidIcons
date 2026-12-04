@@ -28,6 +28,7 @@ jobs:
         run: |
           python tools/generate.py --sample
           python tools/generate.py
+          python tools/sync_notices.py
           python tools/validate.py
       - name: Commit reproducible inputs and results
         run: |
