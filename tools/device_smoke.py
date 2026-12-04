@@ -49,8 +49,9 @@ def exported(pattern):
 pkg="io.github.vadinyt.liquidicons"
 dist=Path("dist")
 apk=next(dist.glob("*.apk"))
+print(adb("shell","df","-h","/data"),flush=True)
 install()
-print(adb("install","-r",str(apk)))
+print(adb("install","--no-incremental","-r",str(apk)))
 adb("shell","wm","size","1080x2340")
 adb("shell","wm","density","450")
 adb("shell","input","keyevent","KEYCODE_WAKEUP")

@@ -28,4 +28,4 @@ def install():
         run(bt/"aapt2","link","-I",platform/"android.jar","--manifest","AndroidManifest.xml","-o","fixture.apk","res.zip")
         run("keytool","-genkeypair","-noprompt","-keystore","fixture.p12","-alias","fixture","-keyalg","RSA","-validity","1","-storepass","android","-dname","CN=Ephemeral CI Fixture")
         run(bt/"apksigner","sign","--ks","fixture.p12","--ks-pass","pass:android","fixture.apk")
-        run("adb","install","-r","fixture.apk")
+        run("adb","install","--no-incremental","-r","fixture.apk")

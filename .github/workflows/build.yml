@@ -79,6 +79,7 @@ jobs:
           target: google_apis
           arch: x86_64
           profile: pixel_6
+          disk-size: 6G
           disable-animations: true
           script: python3 tools/device_smoke.py
       - uses: actions/upload-artifact@v4
