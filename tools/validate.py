@@ -43,9 +43,11 @@ def validate():
     baseline=ROOT/"data/visual-baseline.json"
     if baseline.exists():
         previous=json.loads(baseline.read_text())
-        keys=sorted("ComponentInfo{"+key+"}" for key in components)
+        additions=set(previous.get("approved_additions", []))
+        require(additions <= set(components) and additions <= set(verified),"Missing approved additions")
+        keys=sorted("ComponentInfo{"+key+"}" for key in components if key not in additions)
         require(hashlib.sha256("\n".join(keys).encode()).hexdigest()==previous["component_keys_sha256"],"v1.2.0 component key regression")
-        require(len(verified)==previous["verified_count"],"Verified component count changed")
+        require(len(verified)-len(additions)==previous["verified_count"],"Verified component count changed")
     counts=json.loads((ASSETS/"counts.json").read_text())
     require(counts==dict(unique_icons=len(icons),packages=len({c.split("/")[0] for c in components}),components=len(components)),"Counts")
     for f in ("appfilter.xml","drawable.xml"):

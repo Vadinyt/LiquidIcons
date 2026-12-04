@@ -1,5 +1,6 @@
 {
   "app.valenced/com.discord.main.MainBlush": "discord",
+  "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity": "custom_claude",
   "com.best.deskclock/com.best.deskclock.DeskClock": "generic_clock",
   "com.deliveroo.orderapp/com.deliveroo.orderapp.appicon.default": "custom_deliveroo",
   "com.drdisagree.glasslayer/com.drdisagree.glasslayer.ui.main.MainActivity": "custom_glass_layer",

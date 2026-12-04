@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1
+
+- Added a dedicated original Claude glyph and exact verified Android launcher activity mapping.
+- Preserves the v1.3.0 visual system and historical component-set regression validation.
+
 ## 1.3.0
 
 - Reduced non-glyph center alpha by 85% on the 144 px glass plate; removed broad glint and introduced a directional three-layer optical rim.

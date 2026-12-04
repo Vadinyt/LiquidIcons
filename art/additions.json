@@ -318,5 +318,14 @@
     "components": [
       "df.root/df.root.MainActivity"
     ]
+  },
+  "custom_claude": {
+    "label": "Claude",
+    "path": "art/curated/original/custom_claude.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original geometric radial symbol, not extracted application artwork. Exact package and activity provided by LiquidIcons icon-request export.",
+    "components": [
+      "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"
+    ]
   }
 }

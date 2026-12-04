@@ -42,3 +42,7 @@ The exact app components in art/verified_components.json were observed using And
 ## Version 1.3.0 original refinements
 
 22 existing project-original SVGs were revised as geometric interpretations, not proprietary logo extractions. Existing GPL-3.0-only licensing, upstream pins and component evidence remain unchanged. No new upstream glyphs were imported.
+
+## Version 1.3.1
+
+Claude uses an original GPL-3.0-only radial glyph. The icon-request export provided the package and activity; its proprietary preview bitmap is not redistributed.

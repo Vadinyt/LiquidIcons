@@ -4,5 +4,8 @@
   "component_keys_sha256": "8393401b6210e92be34be8c944a40e141739fa0b67eda0279575d708cbac3524",
   "unique_icons": 10055,
   "verified_count": 32,
-  "center_alpha_mean": 7.129291453615778
+  "center_alpha_mean": 7.129291453615778,
+  "approved_additions": [
+    "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"
+  ]
 }
