@@ -35,6 +35,10 @@ def validate():
         name=item.attrib["drawable"]
         require(key in source and key not in components and name in icons,key)
         components[key]=name
+    verified=json.loads((ROOT/"art/verified_components.json").read_text())
+    aliases=json.loads((ROOT/"data/render-report.json").read_text())["aliases"]
+    for key, slug in verified.items():
+        require(components.get(key)=="li_"+aliases.get(slug,slug), "Verified component missing or incorrect: "+key)
     counts=json.loads((ASSETS/"counts.json").read_text())
     require(counts==dict(unique_icons=len(icons),packages=len({c.split("/")[0] for c in components}),components=len(components)),"Counts")
     for f in ("appfilter.xml","drawable.xml"):

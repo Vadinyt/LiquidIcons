@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0
+
+- Added 32 exact launcher component mappings from a compatibility report, including alternate Discord launcher alias, RCKeyboard, MAWAQIT, Calculator, Clock, Smart Switch, and customization apps.
+- Reused existing licensed and original marks wherever possible; added five original symbols for previously missing apps.
+- Added a mandatory check that each verified component is present with the expected generated drawable, including deduplicated resources.
+- Release CI remains emulator-free.
+
 ## 1.1.0
 
 - Clearer surface, thinner directional rim and lower center opacity.

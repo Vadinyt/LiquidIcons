@@ -117,6 +117,14 @@ def import_assets(base):
         if component.startswith("com.openai.chatgpt/"):
             mappings[component] = ("chatgpt", "lawnicons pinned activity; LiquidIcons 1.1 package-consistent artwork")
     mappings["app.valenced/com.discord.main.Main"] = ("discord", "Previously verified Valenced client activity; Discord client artwork")
+    # Exact launcher components verified by Android's MAIN/LAUNCHER query.
+    # This file contains only public app identifiers and artwork slugs, not a device inventory.
+    for component, key in json.loads((ROOT / "art/verified_components.json").read_text()).items():
+        if not COMPONENT.fullmatch("ComponentInfo{" + component + "}"):
+            raise ValueError("Invalid verified component: " + component)
+        if key not in catalog:
+            raise ValueError("Missing verified glyph: " + key)
+        mappings[component] = (key, "Verified MAIN/LAUNCHER component from compatibility report")
     for component, (key, _) in mappings.items():
         if key not in catalog:
             raise ValueError(f"Unresolved mapping: {component} -> {key}")

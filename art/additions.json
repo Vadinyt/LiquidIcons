@@ -37,8 +37,10 @@
     "label": "RCKeyboard",
     "path": "art/curated/original/rckeyboard.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker. RCKeyboard package rc.keyboard documented, launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker. RCKeyboard package rc.keyboard documented. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "rc.keyboard/rc.keyboard.setup.presentation.MainActivity"
+    ]
   },
   "dynamic_island": {
     "label": "Dynamic Island",
@@ -78,154 +80,243 @@
     "label": "MAWAQIT",
     "path": "art/curated/original/custom_mawaqit.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Original mosque symbol. Official package com.kanout.mawaqit, help.mawaqit.net/fr/articles/11864688-comment-telecharger-l-application-mawaqit; activity pending.",
-    "components": []
+    "evidence": "Original mosque symbol. Official package com.kanout.mawaqit, help.mawaqit.net/fr/articles/11864688-comment-telecharger-l-application-mawaqit. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.kanout.mawaqit/com.kanout.mawaqit.MainActivity"
+    ]
   },
   "custom_jbl_headphones": {
     "label": "JBL Headphones",
     "path": "art/curated/original/custom_jbl_headphones.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Original headphones; Google Play package jbl.stc.com, activity pending.",
-    "components": []
+    "evidence": "Original headphones; Google Play package jbl.stc.com. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "jbl.stc.com/jbl.stc.com.activity.LauncherStartActivity"
+    ]
   },
   "custom_control_center": {
     "label": "Control Center",
     "path": "art/curated/original/custom_control_center.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "dev.flexy.controlcenter/dev.flexy.controlcenter.SettingsActivity"
+    ]
   },
   "custom_search_pill": {
     "label": "Search Pill",
     "path": "art/curated/original/custom_search_pill.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "dev.flexy.searchpill/dev.flexy.searchpill.SettingsRestartX"
+    ]
   },
   "custom_bezel_pop": {
     "label": "Bezel Pop",
     "path": "art/curated/original/custom_bezel_pop.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "dev.flexy.bezelpop/dev.flexy.bezelpop.SettingsActivity"
+    ]
   },
   "custom_app_delete_fx": {
     "label": "App Delete FX",
     "path": "art/curated/original/custom_app_delete_fx.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "dev.s23hype.deletefx/dev.s23hype.deletefx.PreviewActivity"
+    ]
   },
   "custom_glass_layer": {
     "label": "Glass Layer",
     "path": "art/curated/original/custom_glass_layer.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.drdisagree.glasslayer/com.drdisagree.glasslayer.ui.main.MainActivity"
+    ]
   },
   "custom_ios_status_bar": {
     "label": "iOS 27 Status Bar",
     "path": "art/curated/original/custom_ios_status_bar.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "dev.flexy.pixelstatusicons/dev.flexy.pixelstatusicons.SettingsActivity"
+    ]
   },
   "custom_glass_dialer": {
     "label": "Glass Dialer",
     "path": "art/curated/original/custom_glass_dialer.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "io.rootvault.glassdialer/io.rootvault.glassdialer.MainActivity"
+    ]
   },
   "custom_soft_restart": {
     "label": "Soft Restart",
     "path": "art/curated/original/custom_soft_restart.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "io.github.s23hype.advancedpowermenu/io.github.s23hype.advancedpowermenu.MainActivity"
+    ]
   },
   "custom_zfont3": {
     "label": "zFont 3",
     "path": "art/curated/original/custom_zfont3.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.htetznaing.zfont2/com.htetz.zfontcompose.MainActivity"
+    ]
   },
   "custom_native_camera": {
     "label": "Native Camera",
     "path": "art/curated/original/custom_native_camera.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.rawcam.app/com.rawcam.app.ui.MainActivity"
+    ]
   },
   "custom_mobility": {
     "label": "Mobilité",
     "path": "art/curated/original/custom_mobility.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "fr.cityway.maas.leticket/com.is.android.views.MainInstantSystem"
+    ]
   },
   "custom_meetube": {
     "label": "MeeTube",
     "path": "art/curated/original/custom_meetube.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "io.yash.meetube/com.newtube.mobile.icon.Classic"
+    ]
   },
   "custom_one_ui_x": {
     "label": "One UI X",
     "path": "art/curated/original/custom_one_ui_x.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "io.github.soclear.oneuix/io.github.soclear.oneuix.MainActivity"
+    ]
   },
   "custom_smart_switch": {
     "label": "Smart Switch",
     "path": "art/curated/original/custom_smart_switch.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Samsung package com.sec.android.easyMover confirmed; activity pending.",
-    "components": []
+    "evidence": "Samsung package com.sec.android.easyMover confirmed. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity"
+    ]
   },
   "custom_iisland": {
     "label": "iIsland",
     "path": "art/curated/original/custom_iisland.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "dev.android.dynamicisland.s23lab/dev.android.dynamicisland.settings.SettingsActivity"
+    ]
   },
   "custom_deliveroo": {
     "label": "Deliveroo",
     "path": "art/curated/original/custom_deliveroo.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.deliveroo.orderapp/com.deliveroo.orderapp.appicon.default"
+    ]
   },
   "custom_ios_volume": {
     "label": "iOSVolume",
     "path": "art/curated/original/custom_ios_volume.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.s23hype.iosvolume/com.s23hype.iosvolume.MainActivity"
+    ]
   },
   "custom_weather_tile": {
     "label": "Weather Tile",
     "path": "art/curated/original/custom_weather_tile.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "dev.flexy.weathertile/dev.flexy.weathertile.SettingsActivity"
+    ]
   },
   "custom_ioneui": {
     "label": "iOneUi",
     "path": "art/curated/original/custom_ioneui.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "io.orvex.oneui/io.orvex.oneui.settings.MainActivity"
+    ]
   },
   "custom_iglass_icons": {
     "label": "iGlass Icons",
     "path": "art/curated/original/custom_iglass_icons.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
-    "components": []
+    "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.italiano.iglass/com.italiano.iglass.MainActivity"
+    ]
+  },
+  "custom_defense_plus": {
+    "label": "Défense+",
+    "path": "art/curated/original/custom_defense_plus.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "fr.gouv.defense.minarm.defenseplus/fr.gouv.defense.minarm.defenseplus.MainActivity"
+    ]
+  },
+  "custom_xapk_installer": {
+    "label": "XAPK Installer",
+    "path": "art/curated/original/custom_xapk_installer.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.wuliang.xapkinstaller/com.wuliang.xapkinstaller.ui.splash.SplashActivity"
+    ]
+  },
+  "custom_root_chat": {
+    "label": "Root",
+    "path": "art/curated/original/custom_root_chat.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "com.rootapp.mobile/com.rootapp.mobile.MainActivity"
+    ]
+  },
+  "custom_square": {
+    "label": "Square",
+    "path": "art/curated/original/custom_square.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "dev.lelonio.square/dev.lelonio.square.ui.MainActivity"
+    ]
+  },
+  "custom_dirtyfrag": {
+    "label": "DirtyFrag",
+    "path": "art/curated/original/custom_dirtyfrag.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "components": [
+      "df.root/df.root.MainActivity"
+    ]
   }
 }

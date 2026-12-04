@@ -34,3 +34,7 @@ The source-specific descriptions in art/additions.json identify the evidence for
 ## Version 1.1.0 feedback
 
 New original glyphs under art/curated/original/custom_*.svg are licensed GPL-3.0-only. No proprietary APK artwork is extracted. Entries in art/additions.json record evidence. iSettings, LiquidClock and Papillon launcher components were inspected in source manifests and configuration. Apps without verified activities are manual picker entries only. Previously verified ChatGPT and Valenced components retain explicit artwork overrides.
+
+## Version 1.2.0 mappings
+
+The exact app components in art/verified_components.json were observed using Android's launchable-activity query in a compatibility report. Only app identifiers and icon slugs are retained, not an uploaded device inventory. Five additional original symbols are GPL-3.0-only. Existing source licensing and provenance are unchanged.
