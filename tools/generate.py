@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 import resvg_py
+from encoding import indexed
 
 ROOT = Path(__file__).resolve().parents[1]
 MAIN = ROOT / "app/src/main"
@@ -53,6 +54,9 @@ def compose(entry, size):
         raise ValueError("solid rectangular mark")
     scale = size * (.582 if density < .65 else .548) / max(alpha.size)
     alpha = alpha.resize((max(1, round(alpha.width * scale)), max(1, round(alpha.height * scale))), RESAMPLE)
+    peak = alpha.getextrema()[1]
+    if peak < 64: raise ValueError("undersized low-contrast mark")
+    if peak < 255: alpha = alpha.point(lambda a: min(255,round(a*255/peak)))
     weights = np.asarray(alpha, dtype=float)
     cx = float(np.average(np.arange(alpha.width), weights=weights.sum(axis=0)))
     cy = float(np.average(np.arange(alpha.height), weights=weights.sum(axis=1)))
@@ -80,7 +84,7 @@ def render(job):
         return slug, sha(target.read_bytes()), ""
     try:
         # Keep a single grayscale and alpha channel to cut APK size without tinting the artwork.
-        image = compose(entry, SIZE).convert("LA")
+        image = indexed(compose(entry, SIZE))
     except ValueError as exception:
         return slug, "", str(exception)
     image.save(target, compress_level=9)
@@ -174,7 +178,7 @@ def main():
     folder=ROOT/".cache/sample" if args.sample else OUT
     folder.mkdir(exist_ok=True,parents=True)
     (ROOT/".cache/render").mkdir(exist_ok=True,parents=True)
-    version=sha(Path(__file__).read_bytes()+(ROOT/"art/liquid-clear.svg").read_bytes())
+    version=sha(Path(__file__).read_bytes()+(ROOT/"art/liquid-clear.svg").read_bytes()+(ROOT/"art/palette.json").read_bytes()+(ROOT/"tools/encoding.py").read_bytes())
     selection=SELECTION["sample"] if args.sample else sorted(rows)
     jobs=[(s,rows[s],folder,version) for s in selection]
     aliases, hashes, skipped = {}, {}, {}

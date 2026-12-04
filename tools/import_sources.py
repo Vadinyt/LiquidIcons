@@ -53,6 +53,7 @@ def export_json(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
 
 def import_assets(base):
+    (ROOT / "licenses").mkdir(exist_ok=True)
     for key, (repo, commit) in UPSTREAM.items():
         checkout(base / key, repo, commit)
         shutil.copyfile(base / key / "LICENSE", ROOT / "licenses" / (key + ".txt"))
