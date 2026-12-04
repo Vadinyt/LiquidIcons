@@ -442,7 +442,7 @@
   <item component="ComponentInfo{app.universal.revanced.manager/app.urv.manager.MainActivity}" drawable="li_urv_manager" />
   <item component="ComponentInfo{app.useflash.teller/app.useflash.teller.MainActivity}" drawable="li_flash" />
   <item component="ComponentInfo{app.valenced.manager/app.valenced.manager.ui.activity.MainActivity}" drawable="li_valenced" />
-  <item component="ComponentInfo{app.valenced/com.discord.main.Main}" drawable="li_valenced" />
+  <item component="ComponentInfo{app.valenced/com.discord.main.Main}" drawable="li_discord" />
   <item component="ComponentInfo{app.vanadium.browser/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
   <item component="ComponentInfo{app.vela/app.vela.Launcher}" drawable="li_vela_maps" />
   <item component="ComponentInfo{app.vela/app.vela.LauncherMaps}" drawable="li_vela_maps" />
@@ -9742,7 +9742,7 @@
   <item component="ComponentInfo{com.onzane.onzaneapp/com.onzane.onzaneapp.MainActivity}" drawable="li_onzane" />
   <item component="ComponentInfo{com.opalastudios.pads/org.cocos2dx.cpp.AppActivity}" drawable="li_generic_grid_3x3" />
   <item component="ComponentInfo{com.opautoclicker.autoclicker/com.opautoclicker.autoclicker.activities.MainActivity}" drawable="li_op_auto_clicker" />
-  <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.CodexLauncherActivity}" drawable="li_codex" />
+  <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.CodexLauncherActivity}" drawable="li_chatgpt" />
   <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}" drawable="li_chatgpt" />
   <item component="ComponentInfo{com.openai.chatgpt/md.elway.evo.screen.chat.ChatActivity}" drawable="li_chatgpt" />
   <item component="ComponentInfo{com.openbubbles.messaging/com.bluebubbles.messaging.MainActivity}" drawable="li_openbubbles" />
@@ -13365,7 +13365,7 @@
   <item component="ComponentInfo{com.ttop.app.apex/com.ttop.app.apex.ui.activities.MainActivity}" drawable="li_apex_music" />
   <item component="ComponentInfo{com.ttxapps.autosync/com.ttxapps.sync.app.MainActivity}" drawable="li_autosync" />
   <item component="ComponentInfo{com.ttxapps.drivesync/com.ttxapps.sync.app.MainActivity}" drawable="li_autosync_for_google_drive" />
-  <item component="ComponentInfo{com.ttxapps.dropsync/com.ttxapps.sync.app.MainActivity}" drawable="li_cube_escape_collection" />
+  <item component="ComponentInfo{com.ttxapps.dropsync/com.ttxapps.sync.app.MainActivity}" drawable="li_dropsync" />
   <item component="ComponentInfo{com.ttxapps.megasync/com.ttxapps.sync.app.MainActivity}" drawable="li_megasync" />
   <item component="ComponentInfo{com.ttxapps.onesyncv2/com.ttxapps.sync.app.MainActivity}" drawable="li_onesync" />
   <item component="ComponentInfo{com.tubaflixtrailers/com.tubaflixtrailers.ui.splash.SplashActivity}" drawable="li_mflix" />
@@ -15473,6 +15473,7 @@
   <item component="ComponentInfo{dev.ukanth.iconmanager/dev.ukanth.iconmgr.MainActivity}" drawable="li_micopacks" />
   <item component="ComponentInfo{dev.ukanth.ufirewall/dev.ukanth.ufirewall.MainActivity}" drawable="li_frost_afwall" />
   <item component="ComponentInfo{dev.umfahrer.vocabulary/dev.umfahrer.vocabulary.MainActivity}" drawable="li_vocabulary_trainer" />
+  <item component="ComponentInfo{dev.vadinyt.isettings/dev.vadinyt.isettings.ConfigActivity}" drawable="li_custom_isettings" />
   <item component="ComponentInfo{dev.vulcanlauncher/dev.vulcanlauncher.MainActivity}" drawable="li_vulcan" />
   <item component="ComponentInfo{dev.yashgarg.qbit/dev.yashgarg.qbit.MainActivity}" drawable="li_qbittorrent_manager" />
   <item component="ComponentInfo{dev.zwander.lemmyredirect/dev.zwander.lemmyredirect.MainActivity}" drawable="li_lemmy_redirect" />
@@ -16430,6 +16431,7 @@
   <item component="ComponentInfo{io.github.takusan23.newradiosupporter/io.github.takusan23.newradiosupporter.MainActivity}" drawable="li_newradiosupporter" />
   <item component="ComponentInfo{io.github.tiefseetauchner.tiefprompt/io.github.tiefseetauchner.tiefprompt.MainActivity}" drawable="li_tiefprompt" />
   <item component="ComponentInfo{io.github.tsutsu3.pi_hole_client/io.github.tsutsu3.pi_hole_client.MainActivity}" drawable="li_pi_hole_client" />
+  <item component="ComponentInfo{io.github.vadinyt.liquidclock/io.github.vadinyt.liquidclock.SettingsActivity}" drawable="li_custom_liquidclock" />
   <item component="ComponentInfo{io.github.vadinyt.liquidicons/io.github.vadinyt.liquidicons.MainActivity}" drawable="li_liquidicons" />
   <item component="ComponentInfo{io.github.videosplitterapp/io.github.videosplitterapp.main.MainActivity}" drawable="li_video_splitter" />
   <item component="ComponentInfo{io.github.visnkmr.powermenu/io.github.visnkmr.powermenu.MainActivity}" drawable="li_generic_power" />
@@ -20510,6 +20512,7 @@
   <item component="ComponentInfo{xyz.easypro.httpcustom/dev.epro.httpcustom.MainActivity}" drawable="li_http_custom" />
   <item component="ComponentInfo{xyz.easypro.httpcustom/team.dev.epro.apkcustom.MainActivity}" drawable="li_http_custom" />
   <item component="ComponentInfo{xyz.flarial.client/com.flarial.client.MainActivity}" drawable="li_flarial" />
+  <item component="ComponentInfo{xyz.getpapillon.app/xyz.getpapillon.app.MainActivity}" drawable="li_custom_papillon" />
   <item component="ComponentInfo{xyz.ggorg.easyspot/xyz.ggorg.easyspot.ui.main.MainActivity}" drawable="li_easyspot" />
   <item component="ComponentInfo{xyz.hisname.fireflyiii/xyz.hisname.fireflyiii.ui.HomeActivity}" drawable="li_frost_fireflyiiimobile" />
   <item component="ComponentInfo{xyz.jmir.tachiyomi.mi.debug/eu.kanade.tachiyomi.ui.main.MainActivity}" drawable="li_generic_player_debug" />

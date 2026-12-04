@@ -1765,11 +1765,11 @@
  ],
  "app.valenced.manager/app.valenced.manager.ui.activity.MainActivity": [
   "valenced",
-  "Valenced/valenced@f028f8180abd486b17367a63fe1e2e2906d2c00f PackageName.kt changes package and preserves activity names. Lawnicons pins com.discord.main.Main. Manager 1.1.2 APK manifest SHA-256 2fae5c1e7f9ce5b411dfad8f261a0115beb915874e76e17cd5f7cbb9d3613052."
+  "Valenced/valenced@f028f8180abd486b17367a63fe1e2e2906d2c00f PackageName.kt changes package and preserves activity names. Lawnicons pins com.discord.main.Main. Manager 1.1.2 APK manifest SHA-256 2fae5c1e7f9ce5b411dfad8f261a0115beb915874e76e17cd5f7cbb9d3613052. Client uses Discord artwork to distinguish it from manager."
  ],
  "app.valenced/com.discord.main.Main": [
-  "valenced",
-  "Valenced/valenced@f028f8180abd486b17367a63fe1e2e2906d2c00f PackageName.kt changes package and preserves activity names. Lawnicons pins com.discord.main.Main. Manager 1.1.2 APK manifest SHA-256 2fae5c1e7f9ce5b411dfad8f261a0115beb915874e76e17cd5f7cbb9d3613052."
+  "discord",
+  "Previously verified Valenced client activity; Discord client artwork"
  ],
  "app.vanadium.browser/com.google.android.apps.chrome.Main": [
   "google_chrome",
@@ -38968,16 +38968,16 @@
   "lawnicons"
  ],
  "com.openai.chatgpt/com.openai.chatgpt.CodexLauncherActivity": [
-  "codex",
-  "lawnicons"
+  "chatgpt",
+  "lawnicons pinned activity; LiquidIcons 1.1 package-consistent artwork"
  ],
  "com.openai.chatgpt/com.openai.chatgpt.MainActivity": [
   "chatgpt",
-  "lawnicons"
+  "lawnicons pinned activity; LiquidIcons 1.1 package-consistent artwork"
  ],
  "com.openai.chatgpt/md.elway.evo.screen.chat.ChatActivity": [
   "chatgpt",
-  "lawnicons"
+  "lawnicons pinned activity; LiquidIcons 1.1 package-consistent artwork"
  ],
  "com.openbubbles.messaging/com.bluebubbles.messaging.MainActivity": [
   "openbubbles",
@@ -61891,6 +61891,10 @@
   "vocabulary_trainer",
   "lawnicons"
  ],
+ "dev.vadinyt.isettings/dev.vadinyt.isettings.ConfigActivity": [
+  "custom_isettings",
+  "Vadinyt/isettings AndroidManifest.xml blob 2b30c59109ceb2d95ccc6d17a764b0a97cc8cbae and app/build.gradle applicationId."
+ ],
  "dev.vulcanlauncher/dev.vulcanlauncher.MainActivity": [
   "vulcan",
   "lawnicons"
@@ -65718,6 +65722,10 @@
  "io.github.tsutsu3.pi_hole_client/io.github.tsutsu3.pi_hole_client.MainActivity": [
   "pi_hole_client",
   "lawnicons"
+ ],
+ "io.github.vadinyt.liquidclock/io.github.vadinyt.liquidclock.SettingsActivity": [
+  "custom_liquidclock",
+  "Vadinyt/LiquidClock AndroidManifest.xml blob b8b63cfe4a21a6a7c112eb867bf24d4b413592eb; app/build.gradle.kts blob e9db41960c8d2761e17e9396f66d9df945baeb4e."
  ],
  "io.github.vadinyt.liquidicons/io.github.vadinyt.liquidicons.MainActivity": [
   "liquidicons",
@@ -82042,6 +82050,10 @@
  "xyz.flarial.client/com.flarial.client.MainActivity": [
   "flarial",
   "lawnicons"
+ ],
+ "xyz.getpapillon.app/xyz.getpapillon.app.MainActivity": [
+  "custom_papillon",
+  "PapillonApp/Papillon app.config.ts android.package and android/app/src/main/AndroidManifest.xml .MainActivity MAIN/LAUNCHER. Original butterfly, not copied artwork."
  ],
  "xyz.ggorg.easyspot/xyz.ggorg.easyspot.ui.main.MainActivity": [
   "easyspot",

@@ -2270,6 +2270,7 @@
     <item>li_dropout</item>
     <item>li_drops</item>
     <item>li_drops_icons</item>
+    <item>li_dropsync</item>
     <item>li_dropticket</item>
     <item>li_dropzone</item>
     <item>li_drtv</item>
@@ -10008,7 +10009,11 @@
     <item>li_generic_voice_recorder_waves</item>
     <item>li_generic_voice_recorder_waves_dev</item>
     <item>li_generic_voicemail</item>
+    <item>li_custom_app_delete_fx</item>
+    <item>li_custom_bezel_pop</item>
     <item>li_chatgpt</item>
+    <item>li_custom_control_center</item>
+    <item>li_custom_deliveroo</item>
     <item>li_exteragram</item>
     <item>li_f_droid</item>
     <item>li_facemoji</item>
@@ -10016,14 +10021,35 @@
     <item>li_firefox</item>
     <item>li_gboard</item>
     <item>li_github</item>
+    <item>li_custom_glass_dialer</item>
+    <item>li_custom_glass_layer</item>
+    <item>li_custom_iglass_icons</item>
+    <item>li_custom_iisland</item>
+    <item>li_custom_ioneui</item>
+    <item>li_custom_ios_status_bar</item>
+    <item>li_custom_ios_volume</item>
+    <item>li_custom_isettings</item>
+    <item>li_custom_jbl_headphones</item>
     <item>li_kahoot</item>
+    <item>li_custom_liquidclock</item>
     <item>li_liquidicons</item>
+    <item>li_custom_mawaqit</item>
+    <item>li_custom_meetube</item>
+    <item>li_custom_mobility</item>
+    <item>li_custom_native_camera</item>
     <item>li_notion</item>
     <item>li_obtainium</item>
+    <item>li_custom_one_ui_x</item>
     <item>li_oneglass</item>
+    <item>li_custom_papillon</item>
     <item>li_pronote</item>
     <item>li_quizlet</item>
+    <item>li_custom_search_pill</item>
     <item>li_shizuku</item>
+    <item>li_custom_smart_switch</item>
+    <item>li_custom_soft_restart</item>
     <item>li_termux</item>
+    <item>li_custom_weather_tile</item>
+    <item>li_custom_zfont3</item>
   </string-array>
 </resources>
