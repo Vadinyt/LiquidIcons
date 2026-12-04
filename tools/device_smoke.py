@@ -58,7 +58,7 @@ def launch_candidate(package):
                 ["adb", "shell", "cmd", "package", "resolve-activity", "--brief", "-n", component],
                 capture_output=True, text=True, timeout=20
             )
-            if resolve.returncode == 0 and component in resolve.stdout:
+            if resolve.returncode == 0 and (component in resolve.stdout or (package + "/" + package + ".MainActivity") in resolve.stdout):
                 start = subprocess.run(
                     ["adb", "shell", "am", "start", "-W", "-n", component],
                     capture_output=True, text=True, timeout=45
