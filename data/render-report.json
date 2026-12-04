@@ -6,16 +6,16 @@
   "cosa": "captions",
   "dropsync": "cube_escape_collection",
   "fortuno": "felix",
-  "frost_fdroid": "f_droid",
-  "frost_firefox": "firefox",
-  "frost_sgit": "frost_mgit",
-  "google_chrome": "frost_chrome",
   "gsmnet": "chessup",
   "oplati_kids": "oplati",
   "osym": "feedme",
   "premise": "dual_n_back",
   "snes9x_ex": "dips",
   "swissid": "scene_plus",
-  "vattenfall_my_highlights": "vattenfall_energy"
+  "vattenfall_my_highlights": "vattenfall_energy",
+  "frost_chrome": "google_chrome",
+  "frost_fdroid": "f_droid",
+  "frost_firefox": "firefox",
+  "frost_sgit": "frost_mgit"
  }
 }

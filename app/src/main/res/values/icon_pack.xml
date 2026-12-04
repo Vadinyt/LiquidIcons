@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-  <string-array name="icon_pack">
+  <string-array name="icon_pack" translatable="false">
     <item>li_mono</item>
     <item>li_and_leo</item>
     <item>li_plus_home</item>
@@ -1550,7 +1550,6 @@
     <item>li_chowdeck</item>
     <item>li_chromatic_vision_simulator</item>
     <item>li_chrome_remote_desktop</item>
-    <item>li_frost_chrome</item>
     <item>li_chronal</item>
     <item>li_chrono_artm</item>
     <item>li_chronopost_maroc</item>
@@ -9812,6 +9811,7 @@
     <item>li_pokemon_go</item>
     <item>li_roblox</item>
     <item>li_google_gemini</item>
+    <item>li_google_chrome</item>
     <item>li_gmail</item>
     <item>li_google</item>
     <item>li_google_admin</item>

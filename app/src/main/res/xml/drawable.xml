@@ -1550,7 +1550,6 @@
   <item drawable="li_chowdeck" />
   <item drawable="li_chromatic_vision_simulator" />
   <item drawable="li_chrome_remote_desktop" />
-  <item drawable="li_frost_chrome" />
   <item drawable="li_chronal" />
   <item drawable="li_chrono_artm" />
   <item drawable="li_chronopost_maroc" />
@@ -9814,6 +9813,7 @@
   <item drawable="li_roblox" />
   <category title="Google" />
   <item drawable="li_google_gemini" />
+  <item drawable="li_google_chrome" />
   <item drawable="li_gmail" />
   <item drawable="li_google" />
   <item drawable="li_google_admin" />

@@ -443,7 +443,7 @@
   <item component="ComponentInfo{app.useflash.teller/app.useflash.teller.MainActivity}" drawable="li_flash" />
   <item component="ComponentInfo{app.valenced.manager/app.valenced.manager.ui.activity.MainActivity}" drawable="li_valenced" />
   <item component="ComponentInfo{app.valenced/com.discord.main.Main}" drawable="li_valenced" />
-  <item component="ComponentInfo{app.vanadium.browser/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
+  <item component="ComponentInfo{app.vanadium.browser/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
   <item component="ComponentInfo{app.vela/app.vela.Launcher}" drawable="li_vela_maps" />
   <item component="ComponentInfo{app.vela/app.vela.LauncherMaps}" drawable="li_vela_maps" />
   <item component="ComponentInfo{app.vger.voyager/app.vger.voyager.MainActivity}" drawable="li_voyager_for_lemmy" />
@@ -2098,8 +2098,8 @@
   <item component="ComponentInfo{com.android.camera2/com.android.camera.SecureCameraActivity}" drawable="li_generic_camera" />
   <item component="ComponentInfo{com.android.camera2/com.android.camera.VideoCamera}" drawable="li_generic_camera" />
   <item component="ComponentInfo{com.android.camera2/com.android.camera.app.CameraApp}" drawable="li_generic_camera" />
-  <item component="ComponentInfo{com.android.chrome/com.android.chrome.Main}" drawable="li_frost_chrome" />
-  <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
+  <item component="ComponentInfo{com.android.chrome/com.android.chrome.Main}" drawable="li_google_chrome" />
+  <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
   <item component="ComponentInfo{com.android.contacts/com.android.contacts.BaiJiaXingActivity}" drawable="li_google_contacts" />
   <item component="ComponentInfo{com.android.contacts/com.android.contacts.BbDialtactsMainFrameActivity}" drawable="li_google_contacts" />
   <item component="ComponentInfo{com.android.contacts/com.android.contacts.CallDialtactsActivity}" drawable="li_google_contacts" />
@@ -16385,7 +16385,7 @@
   <item component="ComponentInfo{io.github.jd1378.otphelper/io.github.jd1378.otphelper.MainActivity}" drawable="li_copy_sms_code" />
   <item component="ComponentInfo{io.github.jica98/com.teen.dailyanimelist.MainActivity}" drawable="li_dailyal" />
   <item component="ComponentInfo{io.github.jqssun.airplay/io.github.jqssun.airplay.MainActivity}" drawable="li_airplay" />
-  <item component="ComponentInfo{io.github.jqssun.helium/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
+  <item component="ComponentInfo{io.github.jqssun.helium/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
   <item component="ComponentInfo{io.github.leonidius20.recorder.lite/io.github.leonidius20.recorder.MainActivity}" drawable="li_rec_studio_lite" />
   <item component="ComponentInfo{io.github.lime3ds.android/io.github.lime3ds.android.ui.main.MainActivity}" drawable="li_azahar_emulator" />
   <item component="ComponentInfo{io.github.lime3ds.android/org.citra.citra_emu.ui.main.MainActivity}" drawable="li_azahar_emulator" />
@@ -17954,7 +17954,7 @@
   <item component="ComponentInfo{org.bromite.bromite.dev/com.google.android.apps.chrome.Main}" drawable="li_google_chrome_dev" />
   <item component="ComponentInfo{org.bromite.bromite/com.google.android.apps.chrome.Main}" drawable="li_bromite" />
   <item component="ComponentInfo{org.bromite.bromite/org.chromium.chrome.browser.ChromeTabbedActivity}" drawable="li_bromite" />
-  <item component="ComponentInfo{org.bromite.chromium/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
+  <item component="ComponentInfo{org.bromite.chromium/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
   <item component="ComponentInfo{org.bsfinternational.bsfapp/org.bsfinternational.bsfapp.MainActivity}" drawable="li_bible_study_fellowship" />
   <item component="ComponentInfo{org.buffer.android/org.buffer.android.ui.splash.SplashScreenActivity}" drawable="li_buffer" />
   <item component="ComponentInfo{org.calyxinstitute.vpn/se.leap.bitmaskclient.StartActivity}" drawable="li_calyx_vpn" />
@@ -17967,10 +17967,10 @@
   <item component="ComponentInfo{org.calyxos.recorder/org.lineageos.recorder.RecorderActivity}" drawable="li_generic_voice_recorder_waves" />
   <item component="ComponentInfo{org.catrobat.paintroid/org.catrobat.paintroid.MainActivity}" drawable="li_pocket_paint" />
   <item component="ComponentInfo{org.chargeplacescotland.chargeplacescotlandapp/com.thecoreui.MainActivity}" drawable="li_chargeplace_scotland" />
-  <item component="ComponentInfo{org.chromium.chrome.stable/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
-  <item component="ComponentInfo{org.chromium.chrome/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
-  <item component="ComponentInfo{org.chromium.chrome/org.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
-  <item component="ComponentInfo{org.chromium.thorium/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
+  <item component="ComponentInfo{org.chromium.chrome.stable/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
+  <item component="ComponentInfo{org.chromium.chrome/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
+  <item component="ComponentInfo{org.chromium.chrome/org.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
+  <item component="ComponentInfo{org.chromium.thorium/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
   <item component="ComponentInfo{org.chromium.webapk.a502d325b396f89ec_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="li_radarr" />
   <item component="ComponentInfo{org.chromium.webapk.aa95d741c670a63fb_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="li_sonarr" />
   <item component="ComponentInfo{org.citron.citron_emu/org.citron.citron_emu.ui.main.MainActivity}" drawable="li_citron_neo" />
@@ -18648,7 +18648,7 @@
   <item component="ComponentInfo{org.nixgame.ruler/org.nixgame.ruler.ActivityRuler}" drawable="li_ruler" />
   <item component="ComponentInfo{org.nonononoki.hendroid/me.devsaki.hentoid.activities.SplashActivity}" drawable="li_frost_hendroid" />
   <item component="ComponentInfo{org.northernrail.android/com.buynowmobile.MainActivity}" drawable="li_northern" />
-  <item component="ComponentInfo{org.notphenom.swe.browser/org.notphenom.swe.browser.Main}" drawable="li_frost_chrome" />
+  <item component="ComponentInfo{org.notphenom.swe.browser/org.notphenom.swe.browser.Main}" drawable="li_google_chrome" />
   <item component="ComponentInfo{org.nqmgaming.aneko/org.nqmgaming.aneko.presentation.ANekoActivity}" drawable="li_aneko_reborn" />
   <item component="ComponentInfo{org.nsh07.pomodoro/org.nsh07.pomodoro.MainActivity}" drawable="li_tomato" />
   <item component="ComponentInfo{org.nsh07.wikireader/org.nsh07.wikireader.MainActivity}" drawable="li_wikireader" />
@@ -18967,10 +18967,10 @@
   <item component="ComponentInfo{org.trimet.mt.accounts/com.moovel.rider.AuthActivity}" drawable="li_hop_fastpass" />
   <item component="ComponentInfo{org.ultimatum.ultimatum/com.google.android.apps.chrome.Main}" drawable="li_ultimatum" />
   <item component="ComponentInfo{org.ungoogled.android.apps.maps/com.google.android.maps.MapsActivity}" drawable="li_google_maps" />
-  <item component="ComponentInfo{org.ungoogled.chromium.extensions.stable/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
-  <item component="ComponentInfo{org.ungoogled.chromium.extensions/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
-  <item component="ComponentInfo{org.ungoogled.chromium.stable/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
-  <item component="ComponentInfo{org.ungoogled.chromium/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
+  <item component="ComponentInfo{org.ungoogled.chromium.extensions.stable/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
+  <item component="ComponentInfo{org.ungoogled.chromium.extensions/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
+  <item component="ComponentInfo{org.ungoogled.chromium.stable/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
+  <item component="ComponentInfo{org.ungoogled.chromium/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
   <item component="ComponentInfo{org.unifiedpush.distributor.sunup/org.unifiedpush.distributor.sunup.activities.MainActivity}" drawable="li_sunup" />
   <item component="ComponentInfo{org.universal.bibliafiel_comentada/org.universal.bibliafiel_comentada.screen.main.MainActivity}" drawable="li_generic_bible" />
   <item component="ComponentInfo{org.uscradio.kusc/com.kusc.classicalkusc.screen.splash.SplashActivity}" drawable="li_frost_kusc" />
@@ -20337,7 +20337,7 @@
   <item component="ComponentInfo{us.spotco.malwarescanner/us.spotco.malwarescanner.MainActivity}" drawable="li_hypatia" />
   <item component="ComponentInfo{us.spotco.maps/us.spotco.maps.MainActivity}" drawable="li_gmaps_wv" />
   <item component="ComponentInfo{us.spotco.motionlock/us.spotco.motionlock.MainActivity}" drawable="li_motionlock" />
-  <item component="ComponentInfo{us.spotco.mulch/com.google.android.apps.chrome.Main}" drawable="li_frost_chrome" />
+  <item component="ComponentInfo{us.spotco.mulch/com.google.android.apps.chrome.Main}" drawable="li_google_chrome" />
   <item component="ComponentInfo{us.ultrasurf.mobile.ultrasurf/us.ultrasurf.mobile.ultrasurf.MainActivity}" drawable="li_ultrasurf" />
   <item component="ComponentInfo{us.zoom.videomeetings/com.zipow.videobox.LauncherActivity}" drawable="li_zoom" />
   <item component="ComponentInfo{utarit.SoliPay/utarit.SoliPay.view.SplashActivity}" drawable="li_soliclub" />
