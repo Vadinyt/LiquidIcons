@@ -70263,7 +70263,7 @@
   "path": "art/curated/original/rckeyboard.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker. RCKeyboard package rc.keyboard documented. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "1f6e822b84589f29dd605ec4205fdaadfa20b85d0a95257195faccc17a81bd05"
+  "sha256": "5347712c180bef1fcdae14741cb3ba006291846d210cf5ed2cd370577c523b59"
  },
  "dynamic_island": {
   "label": "Dynamic Island",
@@ -70284,91 +70284,91 @@
   "path": "art/curated/original/custom_liquidclock.svg",
   "license": "GPL-3.0-only",
   "evidence": "Vadinyt/LiquidClock AndroidManifest.xml blob b8b63cfe4a21a6a7c112eb867bf24d4b413592eb; app/build.gradle.kts blob e9db41960c8d2761e17e9396f66d9df945baeb4e.",
-  "sha256": "35e97d768834a31acdedb9d433f42c8ff5c65d84f207ae1506708fba8523543e"
+  "sha256": "a5fb837679bdd77403545e785e33674f6059890e47d9e17b8bd096721c4ca9b9"
  },
  "custom_papillon": {
   "label": "Papillon",
   "path": "art/curated/original/custom_papillon.svg",
   "license": "GPL-3.0-only",
   "evidence": "PapillonApp/Papillon app.config.ts android.package and android/app/src/main/AndroidManifest.xml .MainActivity MAIN/LAUNCHER. Original butterfly, not copied artwork.",
-  "sha256": "610286ab5b41f18853f5592b60a81a9aaf3556dc8a41f208bb407a522415ce0b"
+  "sha256": "371a8ad881470d5181b02cc6743c1d7b58e2ab1156ffbf6e731f9bf73b72884d"
  },
  "custom_mawaqit": {
   "label": "MAWAQIT",
   "path": "art/curated/original/custom_mawaqit.svg",
   "license": "GPL-3.0-only",
   "evidence": "Original mosque symbol. Official package com.kanout.mawaqit, help.mawaqit.net/fr/articles/11864688-comment-telecharger-l-application-mawaqit. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "b7a4490baa588dfcfda212e5ecdee8beb9ac4c927e06f220fd62e75883e08d33"
+  "sha256": "4d84cb4119b9fb09af2457549aaf5c20f4dc643c45f422c5f0c5a2d40548f1b4"
  },
  "custom_jbl_headphones": {
   "label": "JBL Headphones",
   "path": "art/curated/original/custom_jbl_headphones.svg",
   "license": "GPL-3.0-only",
   "evidence": "Original headphones; Google Play package jbl.stc.com. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "c16b1ca479cdfc84de543fc7b9e2927ca512085684f900f10d236574c718f2f5"
+  "sha256": "fb563ec64a40ac812280fecfaaf3cb8033ac36137de403da5385e4329257b7da"
  },
  "custom_control_center": {
   "label": "Control Center",
   "path": "art/curated/original/custom_control_center.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "5eccd6b5e7aa4a32365ed19f42c6b19357d8ae6835bd0cbc2867a468a3f55f55"
+  "sha256": "637fe5988a866148eb3fe8ea75e470ad66920340abbd1589b38934ad45b5ed07"
  },
  "custom_search_pill": {
   "label": "Search Pill",
   "path": "art/curated/original/custom_search_pill.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "2fa815dcd2f40087f5ba3e2f4f09d92e32c966f0c349047f93f2b0c3914e51dc"
+  "sha256": "8736a7395d08ce7339f4c34b328dab3b0fc8848c517dd69e2c9ba9db56f770f0"
  },
  "custom_bezel_pop": {
   "label": "Bezel Pop",
   "path": "art/curated/original/custom_bezel_pop.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "c9f07c8cc9d56d097b6f56cbcd321c410eb32b5c53365baba25780b1c89aa7a4"
+  "sha256": "f2aa8436ae070f75e5260bdf23adaed9e0e54893b5860114ec0e45c7b15aac7e"
  },
  "custom_app_delete_fx": {
   "label": "App Delete FX",
   "path": "art/curated/original/custom_app_delete_fx.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "4bb07ef1073d0ec86c02a761ee704bfcbc7da6c5dfaecd2ceb4f1dbab0f5ff67"
+  "sha256": "b23e317955f33d3a6be87a6978578e053fd00fca1d0c8ef1bf4b60707f799af4"
  },
  "custom_glass_layer": {
   "label": "Glass Layer",
   "path": "art/curated/original/custom_glass_layer.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "71285088edc2e140ce99afa56e892f6ca78e5cf9660b4c908f37215c021bdc21"
+  "sha256": "8179d8f6dab53e50b9730be78f77d3b1b29d4c5ad899649a79b04e91afe779f4"
  },
  "custom_ios_status_bar": {
   "label": "iOS 27 Status Bar",
   "path": "art/curated/original/custom_ios_status_bar.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "0be2005dfda33d8a2aae1e449c284e017bf8e57f37b6f923758c14a49958f3cd"
+  "sha256": "e470719be6c1196e8a65a01d93111a7525db1cc69df6e7b61e2ab34ae885189e"
  },
  "custom_glass_dialer": {
   "label": "Glass Dialer",
   "path": "art/curated/original/custom_glass_dialer.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "9911d5c58940ae7b41e294b93f427691644030708f8aa6ed85113405880a88ae"
+  "sha256": "89e66c7402006eeafb9e04f80d20ed59bf0b071617f1bb4a205249cb8ebb26b9"
  },
  "custom_soft_restart": {
   "label": "Soft Restart",
   "path": "art/curated/original/custom_soft_restart.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "c20def632a724544dfcfa29e4d25a3a6cf446e98e871a8a32bd31157f6278d50"
+  "sha256": "049ba0c4a571190bebbfda0e2a5d0850af1f1722bc5df74b933becfc1e039e74"
  },
  "custom_zfont3": {
   "label": "zFont 3",
   "path": "art/curated/original/custom_zfont3.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "1c5e7d1e717797da4fa9bce0c756e11000303914b85ec79e55679974a89b116a"
+  "sha256": "1c14f862f3df66c02c23bea5ebe17c80cd0551de6b3c13f3bfe477f44fc53e09"
  },
  "custom_native_camera": {
   "label": "Native Camera",
@@ -70403,7 +70403,7 @@
   "path": "art/curated/original/custom_smart_switch.svg",
   "license": "GPL-3.0-only",
   "evidence": "Samsung package com.sec.android.easyMover confirmed. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "b3acba8bb34d9da71e10dfaa90747b91bcebed35af6dcbe9647cb28482b7ad10"
+  "sha256": "fb0b0d817ea91d7d7b5f459e17f4978c33c7ad8e10a448d781bb0f06924b5163"
  },
  "custom_iisland": {
   "label": "iIsland",
@@ -70417,21 +70417,21 @@
   "path": "art/curated/original/custom_deliveroo.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "27b7e62e522a028cc0a543cb95548ef5d9d1ad885921b67589dc40313cb7f434"
+  "sha256": "dcdae3486f4fb768d64fae0cec61cf3e2952d4a582d7a2f8056c18596ee783f6"
  },
  "custom_ios_volume": {
   "label": "iOSVolume",
   "path": "art/curated/original/custom_ios_volume.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "905801a28f8c5c88c90c71be654fb2ca5ff710ad58745a17cb70da93d4b926e9"
+  "sha256": "6ecf0854dbe56631631e5d53234d7723a88cf8350813351e835a3b536be38587"
  },
  "custom_weather_tile": {
   "label": "Weather Tile",
   "path": "art/curated/original/custom_weather_tile.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "482c94c87db90ae86fdb74301d96338e21c7a86f41731d35d232bc2b50bace7b"
+  "sha256": "ad025124281cd55760f194aba8b9c8b2fdd1f0c83ac2561c35baa0cb89c7290b"
  },
  "custom_ioneui": {
   "label": "iOneUi",
@@ -70445,7 +70445,7 @@
   "path": "art/curated/original/custom_iglass_icons.svg",
   "license": "GPL-3.0-only",
   "evidence": "Manual picker; original symbol. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "9cecfd933a0419a247443eb5079ce8b984c09e2fa6c38e982e4e1a34c102f925"
+  "sha256": "2fa44b455402965c1b55ac0688de1857dabaa8ee1112eb83d3016521f4fc29d7"
  },
  "custom_defense_plus": {
   "label": "Défense+",
@@ -70459,21 +70459,21 @@
   "path": "art/curated/original/custom_xapk_installer.svg",
   "license": "GPL-3.0-only",
   "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "eb9d8450027fef761d40e954c41ec9a704cb6ef10de363f793048d03d92591db"
+  "sha256": "8d63ad8e3a204ac9b2e48ebf5d130a4f729c34a609746d7c9765fa2a82bf4371"
  },
  "custom_root_chat": {
   "label": "Root",
   "path": "art/curated/original/custom_root_chat.svg",
   "license": "GPL-3.0-only",
   "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "dfb1ad78b003505c7531c9a68aa8de56897ef44c84e24fb648d755170565b1d0"
+  "sha256": "aa92f2227cca064c49860a74f2a38403c7dd16107d582121eec18efb65da3fcc"
  },
  "custom_square": {
   "label": "Square",
   "path": "art/curated/original/custom_square.svg",
   "license": "GPL-3.0-only",
   "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "75fd0c4dc2b9d75ad846650fe4fdea2e2cd52e03a0a4ebf800f94d1badccb68a"
+  "sha256": "6428bdebb734e7f6225a745f63635cc07505997f8f579e39f77007a8b7c6b43c"
  },
  "custom_dirtyfrag": {
   "label": "DirtyFrag",

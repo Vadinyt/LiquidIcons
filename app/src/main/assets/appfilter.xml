@@ -17265,7 +17265,7 @@
   <item component="ComponentInfo{mobi.mobiletech.apps.android.netcom/mobi.mobiletech.apps.android.netcom.MainActivity}" drawable="li_telia" />
   <item component="ComponentInfo{mobi.omegacentauri.SendReduced/mobi.omegacentauri.SendReduced.Options}" drawable="li_frost_sendreducedfree" />
   <item component="ComponentInfo{mobi.skred.app/org.twinlife.twinme.ui.SplashScreenActivity}" drawable="li_skred" />
-  <item component="ComponentInfo{mobi.societegenerale.mobile.lappli/mobi.societegenerale.mobile.lappli.MainActivity}" drawable="li_societe_generale_sg" />
+  <item component="ComponentInfo{mobi.societegenerale.mobile.lappli/mobi.societegenerale.mobile.lappli.MainActivity}" drawable="li_ppiicc" />
   <item component="ComponentInfo{mobi.zona/mobi.zona.ui.MainActivity}" drawable="li_zona" />
   <item component="ComponentInfo{mobi.zona/ru.zona.app.android.MainActivity}" drawable="li_zona" />
   <item component="ComponentInfo{mobilesmart.convert.word.to.pdf.documents/mobilesmart.convert.word.to.pdf.documents.main}" drawable="li_generic_pdf_square" />
