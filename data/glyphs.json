@@ -70481,5 +70481,12 @@
   "license": "GPL-3.0-only",
   "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
   "sha256": "1e18684a1bc92c74ac00623e03671bcc79f80a79b7fa7c5b96b640bf58b231ba"
+ },
+ "custom_claude": {
+  "label": "Claude",
+  "path": "art/curated/original/custom_claude.svg",
+  "license": "GPL-3.0-only",
+  "evidence": "Original geometric radial symbol, not extracted application artwork. Exact package and activity provided by LiquidIcons icon-request export.",
+  "sha256": "88bf370711d3cd85e7c8eae14da4ee143e3cf081686200556820100f0e417d34"
  }
 }

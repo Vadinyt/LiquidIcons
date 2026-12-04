@@ -10623,6 +10623,10 @@
   "paperize",
   "lawnicons"
  ],
+ "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity": [
+  "custom_claude",
+  "Verified MAIN/LAUNCHER component from compatibility report"
+ ],
  "com.anticor.evo/com.anticor.evo.activities.SplashActivity": [
   "evo_icons",
   "lawnicons"

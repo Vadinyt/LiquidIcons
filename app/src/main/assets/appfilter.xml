@@ -2656,6 +2656,7 @@
   <item component="ComponentInfo{com.anslayer/com.anslayer.ui.splash.SplashActivity}" drawable="li_anime_slayer" />
   <item component="ComponentInfo{com.anthonyla.paperize/com.anthonyla.paperize.feature.wallpaper.presentation.MainActivity}" drawable="li_paperize" />
   <item component="ComponentInfo{com.anthonyla.paperize/com.anthonyla.paperize.presentation.MainActivity}" drawable="li_paperize" />
+  <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity}" drawable="li_custom_claude" />
   <item component="ComponentInfo{com.anticor.evo/com.anticor.evo.activities.SplashActivity}" drawable="li_evo_icons" />
   <item component="ComponentInfo{com.anticor.flossy/com.anticor.flossy.activities.SplashActivity}" drawable="li_flossy_icons" />
   <item component="ComponentInfo{com.anticor.graby/com.anticor.graby.activities.SplashActivity}" drawable="li_graby_ui_icons" />
