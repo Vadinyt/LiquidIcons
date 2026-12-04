@@ -51,7 +51,8 @@ def install_apk(apk):
 
 def install():
     sdk=Path(os.environ["ANDROID_HOME"])
-    platform=next(p for p in (sdk/"platforms").glob("android-37*") if (p/"android.jar").exists())
+    platforms=[p for p in (sdk/"platforms").iterdir() if (p/"android.jar").exists() and p.name.startswith("android-") and p.name[8:].replace(".","").isdigit() and int(p.name[8:].split(".")[0])>=33]
+    platform=max(platforms,key=lambda p:tuple(map(int,p.name[8:].split("."))))
     bt=max((p for p in (sdk/"build-tools").iterdir() if (p/"apksigner").exists() and p.name.replace(".","").isdigit()), key=lambda p:tuple(map(int,p.name.split("."))))
     with tempfile.TemporaryDirectory() as temp:
         d=Path(temp)
