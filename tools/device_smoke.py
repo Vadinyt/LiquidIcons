@@ -14,10 +14,14 @@ def adb(*args, binary=False):
     return subprocess.check_output(["adb",*args],text=not binary,timeout=45)
 
 def screen():
-    adb("shell","uiautomator","dump","/sdcard/liquidicons-window.xml")
-    return ET.fromstring(adb("exec-out","cat","/sdcard/liquidicons-window.xml"))
+    path="/sdcard/liquidicons-window.xml"
+    adb("shell","rm","-f",path)
+    output=adb("shell","uiautomator","dump",path)
+    if "dumped to:" not in output.lower():
+        raise RuntimeError("UIAutomator produced no fresh hierarchy: "+output)
+    return ET.fromstring(adb("exec-out","cat",path))
 
-def find(predicate, timeout=40):
+def find(predicate, timeout=90):
     until=time.monotonic()+timeout
     labels=[]
     while time.monotonic()<until:
@@ -26,9 +30,9 @@ def find(predicate, timeout=40):
             labels=[n.get("text") for n in nodes if n.get("text")]
             for node in nodes:
                 if predicate(node): return node
-        except (ET.ParseError,subprocess.CalledProcessError):
+        except (ET.ParseError,subprocess.CalledProcessError,subprocess.TimeoutExpired,RuntimeError):
             pass
-        time.sleep(.5)
+        time.sleep(2)
     raise RuntimeError("View missing. Visible labels: "+str(labels))
 
 def tap(node):
@@ -107,7 +111,6 @@ adb("shell","wm","density","450")
 adb("shell","input","keyevent","KEYCODE_WAKEUP")
 adb("shell","wm","dismiss-keyguard")
 launch_candidate(pkg)
-text("Browse icons")
 tap(text("Browse icons"))
 tap(find(lambda n:n.get("class")=="android.widget.EditText"))
 adb("shell","input","text","instagram")
