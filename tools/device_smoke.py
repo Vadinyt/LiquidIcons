@@ -148,6 +148,18 @@ tap(text("About & licenses"))
 tap(text("Open-source notices"))
 text("Close")
 tap(text("Close"))
+# Wait for the dialog window to disappear before sending Back to the activity.
+find(lambda n:n.get("text")=="Open-source notices" and n.get("package")==pkg)
+deadline=time.monotonic()+30
+while time.monotonic()<deadline:
+    try:
+        if not any(n.get("text","").casefold()=="close" for n in screen().iter("node")):
+            break
+    except (RuntimeError,ET.ParseError,subprocess.CalledProcessError,subprocess.TimeoutExpired):
+        pass
+    time.sleep(1)
+else:
+    raise RuntimeError("License dialog did not dismiss")
 adb("shell","input","keyevent","KEYCODE_BACK")
 text("Browse icons")
 evidence=Path("evidence"); evidence.mkdir(exist_ok=True)
