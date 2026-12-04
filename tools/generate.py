@@ -33,11 +33,9 @@ def read_svg(path, size):
 def glass(size):
     return read_svg(ROOT / "art/liquid-clear.svg", MASTER).resize((size, size), RESAMPLE)
 
-def compose(entry, size):
+def glyph_placement(entry, size):
     path = ROOT / entry["path"]
-    if entry.get("kind") == "glass":
-        image = read_svg(path, size) if path.suffix == ".svg" else Image.open(path).convert("RGBA")
-        return image.resize((size, size), RESAMPLE)
+    mask_type = "alpha"
     mark = read_svg(path, 512)
     alpha = mark.getchannel("A")
     if entry.get("upstream") == "frost":
@@ -45,6 +43,7 @@ def compose(entry, size):
         white = ImageChops.multiply(alpha, ImageOps.grayscale(mark))
         if white.getextrema()[1] > 170:
             alpha = white
+            mask_type = "luminance"
     bounds = alpha.point(lambda a: 255 if a >= 12 else 0).getbbox()
     if not bounds:
         raise ValueError("empty mark")
@@ -63,6 +62,14 @@ def compose(entry, size):
     dx = np.clip((alpha.width / 2 - .5 - cx) * .28, -size*.021, size*.021)
     dy = np.clip((alpha.height / 2 - .5 - cy) * .28, -size*.021, size*.021)
     pos = (round((size-alpha.width)/2 + dx), round((size-alpha.height)/2 + dy))
+    return alpha, pos, bounds, mask_type
+
+def compose(entry, size):
+    path = ROOT / entry["path"]
+    if entry.get("kind") == "glass":
+        image = read_svg(path, size) if path.suffix == ".svg" else Image.open(path).convert("RGBA")
+        return image.resize((size, size), RESAMPLE)
+    alpha, pos, _, _ = glyph_placement(entry, size)
     plate = glass(size).copy()
     mask = Image.new("L", plate.size)
     mask.paste(alpha, pos)
@@ -83,7 +90,7 @@ def render(job):
     if stamp.is_file() and target.is_file() and stamp.read_text() == fingerprint:
         return slug, sha(target.read_bytes()), ""
     try:
-        # Keep a single grayscale and alpha channel to cut APK size without tinting the artwork.
+        # Use the shared neutral palette with per-entry alpha.
         image = indexed(compose(entry, SIZE))
     except ValueError as exception:
         return slug, "", str(exception)
@@ -173,6 +180,8 @@ def main():
     if args.master:
         export=ROOT/".cache/masters"
         export.mkdir(exist_ok=True,parents=True)
+        from master import editable_svg
+        editable_svg(rows[args.master], export/(args.master+".svg"), glyph_placement)
         compose(rows[args.master],MASTER).save(export/(args.master+".png"))
         return
     folder=ROOT/".cache/sample" if args.sample else OUT

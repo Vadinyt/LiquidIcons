@@ -1,5 +1,8 @@
 """Exercise the actual candidate APK through the emulator UI and Android document picker."""
+import io
 import json
+import zipfile
+from fixture import install
 from pathlib import Path
 import re
 import subprocess
@@ -34,9 +37,19 @@ def tap(node):
 def text(label):
     return find(lambda n:n.get("text","").casefold()==label.casefold())
 
+def save_document():
+    tap(find(lambda n:n.get("resource-id")=="com.android.documentsui:id/action_menu_select" or
+             n.get("text","").casefold()=="save"))
+
+def exported(pattern):
+    found=adb("shell","find","/sdcard/Download","-iname",pattern).strip().splitlines()
+    if not found: raise RuntimeError("Missing document: "+pattern)
+    return adb("exec-out","cat",found[0],binary=True)
+
 pkg="io.github.vadinyt.liquidicons"
 dist=Path("dist")
 apk=next(dist.glob("*.apk"))
+install()
 print(adb("install","-r",str(apk)))
 adb("shell","wm","size","1080x2340")
 adb("shell","wm","density","450")
@@ -47,18 +60,32 @@ text("Browse icons")
 tap(text("Browse icons"))
 tap(find(lambda n:n.get("class")=="android.widget.EditText"))
 adb("shell","input","text","instagram")
-adb("shell","input","keyevent","KEYCODE_BACK")
+if "mInputShown=true" in adb("shell","dumpsys","input_method"):
+    adb("shell","input","keyevent","KEYCODE_BACK")
 tap(find(lambda n:n.get("content-desc")=="Instagram" or n.get("text")=="Instagram"))
 tap(text("Export PNG"))
-tap(find(lambda n:n.get("resource-id")=="com.android.documentsui:id/action_menu_select" or
-         n.get("text","").casefold()=="save"))
+save_document()
 find(lambda n:n.get("class")=="android.widget.EditText" and n.get("package")==pkg)
-export_path = adb("shell","find","/sdcard/Download","-iname","li_instagram*.png").strip().splitlines()
-if not export_path or not adb("exec-out","cat",export_path[0],binary=True).startswith(bytes.fromhex("89504e470d0a1a0a")):
-    raise RuntimeError("The Android document provider did not write the exported PNG")
+if not exported("li_instagram*.png").startswith(bytes.fromhex("89504e470d0a1a0a")):
+    raise RuntimeError("Invalid exported PNG")
 tap(text("Apps"))
 find(lambda n:"launchable activities covered" in n.get("text",""))
 tap(text("Missing icons only"))
+tap(text("Aaa preview fixture"))
+find(lambda n:"Liquid Clear preview from" in n.get("text",""))
+tap(text("Export PNG"))
+save_document()
+text("Aaa preview fixture")
+if not exported("io.github.vadinyt.iconpack.fixture*.png").startswith(bytes.fromhex("89504e470d0a1a0a")):
+    raise RuntimeError("Invalid generated monochrome PNG")
+tap(text("Aaa preview fixture"))
+tap(text("Save request"))
+save_document()
+text("Aaa preview fixture")
+with zipfile.ZipFile(io.BytesIO(exported("icon-request-io.github.vadinyt.iconpack.fixture*.zip"))) as archive:
+    data=json.loads(archive.read("request.json"))
+    assert data["package"]=="io.github.vadinyt.iconpack.fixture" and data["activity"]=="android.app.Activity"
+    assert archive.read(data["preview"]).startswith(bytes.fromhex("89504e470d0a1a0a"))
 tap(text("Guide"))
 text("1. Open Theme Park")
 adb("shell","input","keyevent","KEYCODE_BACK")
@@ -72,4 +99,4 @@ text("Browse icons")
 evidence=Path("evidence"); evidence.mkdir(exist_ok=True)
 (evidence/"home.png").write_bytes(adb("exec-out","screencap","-p",binary=True))
 (evidence/"device.json").write_text(json.dumps(dict(sdk=adb("shell","getprop","ro.build.version.sdk").strip(),
-    model=adb("shell","getprop","ro.product.model").strip(),apk=apk.name,tests=["install","launch","search","preview","document export","coverage","missing filter","guide","back","licenses"]),indent=2))
+    model=adb("shell","getprop","ro.product.model").strip(),apk=apk.name,tests=["install","launch","search","preview","document export","coverage","missing filter","native monochrome preview and PNG export","request ZIP and metadata","guide","back","licenses"]),indent=2))

@@ -46,7 +46,7 @@ python tools/generate.py
 python tools/validate.py
 ```
 
-Edit the 512 × 512 SVG surface in art/liquid-clear.svg. Source vectors live in art/glyphs and art/curated. Run `python tools/generate.py --master instagram` to render a selected master at 512 px. Android ships a single 144 px transparent resource per unique icon. Use `python tools/import_sources.py` to rebuild the input dataset from the exact upstream commits. The manual asset workflow also restores the licensed test photograph and Gradle wrapper.
+Edit the 512 × 512 SVG surface in art/liquid-clear.svg. Source vectors live in art/glyphs and art/curated. Run `python tools/generate.py --master instagram` to export a self-contained editable SVG and its 512 px PNG side by side in .cache/masters. Android ships a single 144 px transparent resource per unique icon. Use `python tools/import_sources.py` to rebuild the input dataset from the exact upstream commits. The manual asset workflow also restores the licensed test photograph and Gradle wrapper.
 
 ## Validation and limitations
 
