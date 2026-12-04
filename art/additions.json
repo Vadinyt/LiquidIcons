@@ -1,0 +1,51 @@
+{
+  "valenced": {
+    "label": "Valenced",
+    "path": "art/curated/valenced/mark.svg",
+    "license": "GPL-3.0",
+    "evidence": "Valenced/valenced@f028f8180abd486b17367a63fe1e2e2906d2c00f PackageName.kt changes package and preserves activity names. Lawnicons pins com.discord.main.Main. Manager 1.1.2 APK manifest SHA-256 2fae5c1e7f9ce5b411dfad8f261a0115beb915874e76e17cd5f7cbb9d3613052.",
+    "components": [
+      "app.valenced/com.discord.main.Main",
+      "app.valenced.manager/app.valenced.manager.ui.activity.MainActivity"
+    ]
+  },
+  "azenith": {
+    "label": "AZenith",
+    "path": "art/curated/azenith/mark.svg",
+    "license": "Apache-2.0",
+    "evidence": "Liliya2727/AZenith@f0a1fcf919c0f855b4266647e7041b954ac4b3f7 manager/app manifest and applicationId",
+    "components": [
+      "zx.azenith/zx.azenith.Launcher"
+    ]
+  },
+  "liquidicons": {
+    "label": "LiquidIcons",
+    "path": "art/curated/original/liquidicons.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "This repository AndroidManifest.xml",
+    "components": [
+      "io.github.vadinyt.liquidicons/io.github.vadinyt.liquidicons.MainActivity"
+    ]
+  },
+  "oneglass": {
+    "label": "OneGlass / Blur Icons",
+    "path": "art/curated/original/oneglass.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker. OneGlass 8.93-DualWallpaper-r3 APK declares MODULE_SETTINGS only; no MAIN/LAUNCHER component.",
+    "components": []
+  },
+  "rckeyboard": {
+    "label": "RCKeyboard",
+    "path": "art/curated/original/rckeyboard.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker. RCKeyboard package rc.keyboard documented, launcher activity unconfirmed.",
+    "components": []
+  },
+  "dynamic_island": {
+    "label": "Dynamic Island",
+    "path": "art/curated/original/dynamic_island.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker. Multiple unrelated Dynamic Island applications exist.",
+    "components": []
+  }
+}

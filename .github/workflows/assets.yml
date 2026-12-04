@@ -1,0 +1,40 @@
+name: Regenerate icon assets
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r tools/requirements.txt
+      - name: Fetch pinned upstream artwork
+        run: python tools/import_sources.py
+      - name: Restore distribution inputs
+        shell: bash
+        run: |
+          set -eu
+          curl --retry 3 -fsSL https://raw.githubusercontent.com/scikit-image/scikit-image/a160f384523ac70173d069954b7084bee79fb68e/skimage/data/rocket.jpg -o art/rocket.jpg
+          echo "c2dd0de7c538df8d111e479619b129464d0269d0ae5fd18ca91d33a7fdfea95c  art/rocket.jpg" | sha256sum -c
+          cp .cache/upstream/lawnicons/gradle/wrapper/gradle-wrapper.jar gradle/wrapper/
+          cp .cache/upstream/lawnicons/gradlew .cache/upstream/lawnicons/gradlew.bat .
+          chmod +x gradlew
+      - name: Render sample and full collection
+        run: |
+          python tools/generate.py --sample
+          python tools/generate.py
+          python tools/validate.py
+      - name: Commit reproducible inputs and results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add art/glyphs art/rocket.jpg data app/src/main/assets app/src/main/res gradle/wrapper/gradle-wrapper.jar gradlew gradlew.bat licenses docs/previews
+          if ! git diff --cached --quiet; then
+            git commit -m "Regenerate licensed glyphs, verified mappings and production icons"
+            git push origin HEAD:"${GITHUB_REF_NAME}"
+          fi
