@@ -1,8 +1,14 @@
 name: Regenerate icon assets
 on:
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Run release validation after regenerated assets are committed
+        type: boolean
+        default: false
 permissions:
   contents: write
+  actions: write
 jobs:
   regenerate:
     runs-on: ubuntu-24.04
@@ -39,3 +45,8 @@ jobs:
             git commit -m "Regenerate licensed glyphs, verified mappings and production icons"
             git push origin HEAD:"${GITHUB_REF_NAME}"
           fi
+      - name: Dispatch release validation for regenerated commit
+        if: inputs.publish && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build.yml --ref main -f publish=true

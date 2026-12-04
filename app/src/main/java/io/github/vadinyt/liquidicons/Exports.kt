@@ -2,6 +2,7 @@ package io.github.vadinyt.liquidicons
 
 import android.content.Context
 import android.graphics.Bitmap
+import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 import java.util.zip.ZipEntry
@@ -24,6 +25,18 @@ internal object Exports {
     fun png(context: Context, image: Bitmap): File {
         val file=newFile(context,".png")
         file.outputStream().use { check(image.compress(Bitmap.CompressFormat.PNG,100,it)) }
+        return file
+    }
+    fun coverage(context: Context, apps: List<Installed>): File {
+        val file = newFile(context, ".json")
+        val rows = JSONArray()
+        for (app in apps) {
+            rows.put(JSONObject().put("name", app.label)
+                .put("package", app.component.packageName)
+                .put("activity", app.component.className)
+                .put("mappedIcon", app.icon?.resource ?: JSONObject.NULL))
+        }
+        file.writeText(JSONObject().put("format", 1).put("activities", rows).toString(2), Charsets.UTF_8)
         return file
     }
     fun request(context: Context, app: Installed, art: Artwork): File {

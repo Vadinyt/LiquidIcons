@@ -169,6 +169,18 @@ def previews(folder, rows, aliases):
             if len(name)>19: name=name[:18]+"…"
             draw.text((x,y+81),name,anchor="mt",font=font,fill="#27272a" if mood=="bright" else "white",stroke_width=0 if mood=="bright" else 1,stroke_fill="#45434c")
         canvas.convert("RGB").save(preview/(mood+".png"),optimize=True)
+    feedback=SELECTION.get("feedback",[])
+    if feedback:
+        canvas=scenes["color"].convert("RGBA")
+        draw=ImageDraw.Draw(canvas)
+        for i,slug in enumerate(feedback):
+            x=(i%8)*126+63
+            y=(i//8)*110+7
+            icon=Image.open(folder/("li_"+aliases[slug]+".png")).convert("RGBA").resize((74,74),RESAMPLE)
+            canvas.alpha_composite(icon,(x-37,y))
+            name=rows[slug]["label"]
+            draw.text((x,y+81),name if len(name)<=19 else name[:18]+"…",anchor="mt",font=font,fill="white",stroke_width=1,stroke_fill="#45434c")
+        canvas.convert("RGB").save(preview/"device-feedback.png",optimize=True)
 
 def main():
     parser=argparse.ArgumentParser()
@@ -189,7 +201,7 @@ def main():
     (ROOT/".cache/render").mkdir(exist_ok=True,parents=True)
     version=sha(Path(__file__).read_bytes()+(ROOT/"art/liquid-clear.svg").read_bytes()+(ROOT/"art/palette.json").read_bytes()+(ROOT/"tools/encoding.py").read_bytes())
     preferred=set(SELECTION["sample"]) | set(SELECTION["fills"])
-    selection=SELECTION["sample"] if args.sample else sorted(rows,key=lambda s:(s not in preferred,s.startswith("frost_"),s))
+    selection=list(dict.fromkeys(SELECTION["sample"]+SELECTION.get("feedback",[]))) if args.sample else sorted(rows,key=lambda s:(s not in preferred,s.startswith("frost_"),s))
     jobs=[(s,rows[s],folder,version) for s in selection]
     aliases, hashes, skipped = {}, {}, {}
     with ProcessPoolExecutor(args.workers) as pool:

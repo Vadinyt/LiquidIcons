@@ -30,3 +30,7 @@ The dataset records the original file path, source project and SHA-256 for each 
 The release combines permissively licensed inputs with GPL-3.0 artwork and supplies the corresponding source. Apache documents compatibility with GPL version 3. Individual upstream copyright notices and original files are preserved. Marks remain the property of their respective owners. [Apache compatibility statement](https://www.apache.org/licenses/GPL-compatibility.html)
 
 The source-specific descriptions in art/additions.json identify the evidence for manually reviewed entries. For OneGlass, inspection of version 8.93-DualWallpaper-r3 found a module settings activity and no advertised launcher activity. OneGlass / Blur Icons, RCKeyboard and Dynamic Island have manual picker artwork. An unverified package/activity pair contributes zero to automatic coverage. Submitted requests stay on the user's device until they choose to share them.
+
+## Version 1.1.0 feedback
+
+New original glyphs under art/curated/original/custom_*.svg are licensed GPL-3.0-only. No proprietary APK artwork is extracted. Entries in art/additions.json record evidence. iSettings, LiquidClock and Papillon launcher components were inspected in source manifests and configuration. Apps without verified activities are manual picker entries only. Previously verified ChatGPT and Valenced components retain explicit artwork overrides.

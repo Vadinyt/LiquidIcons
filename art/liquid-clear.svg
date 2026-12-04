@@ -2,21 +2,21 @@
   <defs>
     <path id="tile" d="M256 15 C353 15 411 13 451 50 C493 90 497 148 497 256 C497 359 494 416 455 455 C416 494 359 497 256 497 C153 497 96 494 57 455 C18 416 15 359 15 256 C15 151 16 96 56 56 C95 17 153 15 256 15Z"/>
     <linearGradient id="face" x1=".18" x2=".73" y1="0" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#fff" stop-opacity=".20"/><stop offset=".24" stop-color="#fff" stop-opacity=".095"/>
-      <stop offset=".59" stop-color="#fff" stop-opacity=".035"/><stop offset=".85" stop-color="#000" stop-opacity=".09"/>
-      <stop offset="1" stop-color="#000" stop-opacity=".24"/>
+      <stop stop-color="#fff" stop-opacity=".105"/><stop offset=".24" stop-color="#fff" stop-opacity=".045"/>
+      <stop offset=".59" stop-color="#fff" stop-opacity=".015"/><stop offset=".85" stop-color="#000" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".115"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" x2=".84" y1="0" y2="1">
-      <stop stop-color="white" stop-opacity=".74"/><stop offset=".21" stop-color="white" stop-opacity=".30"/>
+      <stop stop-color="white" stop-opacity=".80"/><stop offset=".21" stop-color="white" stop-opacity=".30"/>
       <stop offset=".43" stop-color="white" stop-opacity=".10"/><stop offset=".70" stop-color="#111" stop-opacity=".17"/>
-      <stop offset="1" stop-color="white" stop-opacity=".52"/>
+      <stop offset="1" stop-color="white" stop-opacity=".60"/>
     </linearGradient>
     <radialGradient id="glint" cx=".23" cy="0" r=".67">
-      <stop stop-color="white" stop-opacity=".11"/><stop offset=".63" stop-color="white" stop-opacity="0"/>
+      <stop stop-color="white" stop-opacity=".065"/><stop offset=".63" stop-color="white" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <use href="#tile" fill="url(#face)"/>
-  <use href="#tile" fill="url(#glint)" stroke="url(#edge)" stroke-width="4.3"/>
-  <path d="M49 85 C74 34 113 21 180 19" fill="none" stroke="white" stroke-opacity=".29" stroke-width="2.1" stroke-linecap="round"/>
-  <path d="M469 423 C452 461 423 479 385 486" fill="none" stroke="white" stroke-opacity=".20" stroke-width="1.8" stroke-linecap="round"/>
+  <use href="#tile" fill="url(#glint)" stroke="url(#edge)" stroke-width="3.6"/>
+  <path d="M49 85 C74 34 113 21 180 19" fill="none" stroke="white" stroke-opacity=".40" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M469 423 C452 461 423 479 385 486" fill="none" stroke="white" stroke-opacity=".26" stroke-width="1.8" stroke-linecap="round"/>
 </svg>

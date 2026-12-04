@@ -4,11 +4,7 @@ A free, standalone Android icon pack with one **Liquid Clear** finish. The white
 
 ![32 Liquid Clear icons rendered from the Android resources](docs/previews/color.png)
 
-| Release catalog | Count |
-| --- | ---: |
-| Unique icon images | 10,024 |
-| Distinct mapped Android packages | 13,018 |
-| Distinct package/activity pairs | 20,594 |
+Current counts are computed in [counts.json](app/src/main/assets/counts.json).
 
 Applications can share artwork or expose several launcher activities. Manual picker entries count as artwork only. Figures come from the [generated catalog](app/src/main/assets/counts.json). [See the same 32 icons on five backgrounds](docs/previews).
 
@@ -25,6 +21,7 @@ Install the universal APK from [GitHub Releases](https://github.com/Vadinyt/Liqu
 - Browse or search the icon library by name and category. Tap an icon to preview and export the same PNG artwork.
 - Open **Apps** to check the exact launcher activities visible to the current Android profile. Missing activities can be exported individually as a local ZIP containing the name, package, activity and original icon preview.
 - On Android 13 and later, apps that supply a monochrome adaptive icon can produce a personal Liquid Clear preview. Save the PNG and apply it through a compatible launcher's per-icon editor or Theme Park's **Change icons**. Some providers require saving the image to Pictures for Gallery to display it.
+- Export a local JSON component list from Apps for accurate mapping reports; review it before sharing.
 - Read the installation guide, source link and open-source licenses offline. Nothing runs in the background after application.
 
 ## Build and reproduce
@@ -52,6 +49,6 @@ Edit the 512 × 512 SVG surface in art/liquid-clear.svg. Source vectors live in 
 
 The validator checks every glyph hash, resource reference, PNG size, corner alpha, glyph opacity, duplicate pixel image, picker entry and reported count. Preview sheets use production PNGs on dark, bright, colorful, blurred and detailed photographic backgrounds. CI runs unit tests and Android Lint. Release signing uses a persistent repository secret and a pinned public certificate fingerprint. Release assets include the APK and its SHA-256.
 
-The effect is static. Bright, low-contrast wallpapers can make white glyphs harder to see. Some niche apps retain recognizable outlined upstream marks. Clock and calendar artwork is static. Component mappings come from pinned upstream catalogs or inspected manifests, and may vary by app release, region or profile. A missing activity can be requested from the app. No physical Galaxy S23+ or Samsung Theme Park result is claimed.
+The effect is static. Bright, low-contrast wallpapers can make white glyphs harder to see. Some niche apps retain recognizable outlined upstream marks. Clock and calendar artwork is static. Component mappings come from pinned upstream catalogs or inspected manifests, and may vary by app release, region or profile. A missing activity can be requested from the app. Version 1.0.0 was installed and applied on a physical Galaxy S23+ running One UI 9 using Theme Park, as reported with screenshots. Mapped icons retained visible transparency; niche apps remained unmapped or used incorrect glyphs. Version 1.1.0 requires renewed physical-device validation.
 
 [Asset provenance and audit](ASSET_SOURCES.md) · [Notices](THIRD_PARTY_NOTICES.md) · [Contributing](CONTRIBUTING.md) · [GPL-3.0](LICENSE)

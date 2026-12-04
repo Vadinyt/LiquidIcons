@@ -215,6 +215,8 @@ class MainActivity : Activity() {
         content.addView(info)
         val toggle=CheckBox(this).apply { text="Missing icons only"; isChecked=missingOnly }
         content.addView(toggle)
+        val exportCoverage=action("Export component list") {}.apply { isEnabled=false }
+        content.addView(exportCoverage)
         val list=ListView(this)
         content.addView(list,-1,-1)
         val current=generation
@@ -222,6 +224,13 @@ class MainActivity : Activity() {
             runCatching { library.scan(this) }.onSuccess { apps -> ui {
                 if (generation!=current) return@ui
                 val covered=apps.count { it.icon!=null }
+                exportCoverage.isEnabled=true
+                exportCoverage.setOnClickListener {
+                    AlertDialog.Builder(this).setTitle("Export component list?")
+                        .setMessage("This local JSON contains app names, packages, launcher activities and matched icon names for your current profile. Review it before sharing. No account data or icons are included.")
+                        .setPositiveButton("Export") { _,_-> save("LiquidIcons-components.json","application/json") { Exports.coverage(this,apps) } }
+                        .setNegativeButton("Cancel",null).show()
+                }
                 fun refresh() {
                     val rows=if(missingOnly) apps.filter { it.icon==null } else apps
                     list.adapter=InstalledList(this,art,rows)

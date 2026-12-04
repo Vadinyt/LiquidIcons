@@ -3,9 +3,8 @@
     "label": "Valenced",
     "path": "art/curated/valenced/mark.svg",
     "license": "GPL-3.0",
-    "evidence": "Valenced/valenced@f028f8180abd486b17367a63fe1e2e2906d2c00f PackageName.kt changes package and preserves activity names. Lawnicons pins com.discord.main.Main. Manager 1.1.2 APK manifest SHA-256 2fae5c1e7f9ce5b411dfad8f261a0115beb915874e76e17cd5f7cbb9d3613052.",
+    "evidence": "Valenced/valenced@f028f8180abd486b17367a63fe1e2e2906d2c00f PackageName.kt changes package and preserves activity names. Lawnicons pins com.discord.main.Main. Manager 1.1.2 APK manifest SHA-256 2fae5c1e7f9ce5b411dfad8f261a0115beb915874e76e17cd5f7cbb9d3613052. Client uses Discord artwork to distinguish it from manager.",
     "components": [
-      "app.valenced/com.discord.main.Main",
       "app.valenced.manager/app.valenced.manager.ui.activity.MainActivity"
     ]
   },
@@ -46,6 +45,187 @@
     "path": "art/curated/original/dynamic_island.svg",
     "license": "GPL-3.0-only",
     "evidence": "Manual picker. Multiple unrelated Dynamic Island applications exist.",
+    "components": []
+  },
+  "custom_isettings": {
+    "label": "iSettings",
+    "path": "art/curated/original/custom_isettings.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Vadinyt/isettings AndroidManifest.xml blob 2b30c59109ceb2d95ccc6d17a764b0a97cc8cbae and app/build.gradle applicationId.",
+    "components": [
+      "dev.vadinyt.isettings/dev.vadinyt.isettings.ConfigActivity"
+    ]
+  },
+  "custom_liquidclock": {
+    "label": "LiquidClock",
+    "path": "art/curated/original/custom_liquidclock.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Vadinyt/LiquidClock AndroidManifest.xml blob b8b63cfe4a21a6a7c112eb867bf24d4b413592eb; app/build.gradle.kts blob e9db41960c8d2761e17e9396f66d9df945baeb4e.",
+    "components": [
+      "io.github.vadinyt.liquidclock/io.github.vadinyt.liquidclock.SettingsActivity"
+    ]
+  },
+  "custom_papillon": {
+    "label": "Papillon",
+    "path": "art/curated/original/custom_papillon.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "PapillonApp/Papillon app.config.ts android.package and android/app/src/main/AndroidManifest.xml .MainActivity MAIN/LAUNCHER. Original butterfly, not copied artwork.",
+    "components": [
+      "xyz.getpapillon.app/xyz.getpapillon.app.MainActivity"
+    ]
+  },
+  "custom_mawaqit": {
+    "label": "MAWAQIT",
+    "path": "art/curated/original/custom_mawaqit.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original mosque symbol. Official package com.kanout.mawaqit, help.mawaqit.net/fr/articles/11864688-comment-telecharger-l-application-mawaqit; activity pending.",
+    "components": []
+  },
+  "custom_jbl_headphones": {
+    "label": "JBL Headphones",
+    "path": "art/curated/original/custom_jbl_headphones.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original headphones; Google Play package jbl.stc.com, activity pending.",
+    "components": []
+  },
+  "custom_control_center": {
+    "label": "Control Center",
+    "path": "art/curated/original/custom_control_center.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_search_pill": {
+    "label": "Search Pill",
+    "path": "art/curated/original/custom_search_pill.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_bezel_pop": {
+    "label": "Bezel Pop",
+    "path": "art/curated/original/custom_bezel_pop.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_app_delete_fx": {
+    "label": "App Delete FX",
+    "path": "art/curated/original/custom_app_delete_fx.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_glass_layer": {
+    "label": "Glass Layer",
+    "path": "art/curated/original/custom_glass_layer.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_ios_status_bar": {
+    "label": "iOS 27 Status Bar",
+    "path": "art/curated/original/custom_ios_status_bar.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_glass_dialer": {
+    "label": "Glass Dialer",
+    "path": "art/curated/original/custom_glass_dialer.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_soft_restart": {
+    "label": "Soft Restart",
+    "path": "art/curated/original/custom_soft_restart.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_zfont3": {
+    "label": "zFont 3",
+    "path": "art/curated/original/custom_zfont3.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_native_camera": {
+    "label": "Native Camera",
+    "path": "art/curated/original/custom_native_camera.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_mobility": {
+    "label": "Mobilité",
+    "path": "art/curated/original/custom_mobility.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_meetube": {
+    "label": "MeeTube",
+    "path": "art/curated/original/custom_meetube.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_one_ui_x": {
+    "label": "One UI X",
+    "path": "art/curated/original/custom_one_ui_x.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_smart_switch": {
+    "label": "Smart Switch",
+    "path": "art/curated/original/custom_smart_switch.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Samsung package com.sec.android.easyMover confirmed; activity pending.",
+    "components": []
+  },
+  "custom_iisland": {
+    "label": "iIsland",
+    "path": "art/curated/original/custom_iisland.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_deliveroo": {
+    "label": "Deliveroo",
+    "path": "art/curated/original/custom_deliveroo.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_ios_volume": {
+    "label": "iOSVolume",
+    "path": "art/curated/original/custom_ios_volume.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_weather_tile": {
+    "label": "Weather Tile",
+    "path": "art/curated/original/custom_weather_tile.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_ioneui": {
+    "label": "iOneUi",
+    "path": "art/curated/original/custom_ioneui.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
+    "components": []
+  },
+  "custom_iglass_icons": {
+    "label": "iGlass Icons",
+    "path": "art/curated/original/custom_iglass_icons.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Manual picker; original symbol; exact launcher activity unconfirmed.",
     "components": []
   }
 }

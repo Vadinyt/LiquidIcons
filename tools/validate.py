@@ -44,7 +44,7 @@ def validate():
     require([i.text for i in ET.parse(RES/"values/icon_pack.xml").findall(".//item")]==ordered,"Array")
     for row in json.loads((ROOT/"data/glyphs.json").read_text()).values():
         require(hashlib.sha256((ROOT/row["path"]).read_bytes()).hexdigest()==row["sha256"],row["path"])
-    for name in ("dark","bright","color","photo","blurred"):
+    for name in ("dark","bright","color","photo","blurred","device-feedback"):
         with Image.open(ROOT/"docs/previews"/(name+".png")) as sheet:
             require(sheet.size==(1008,448),name)
     if (MAIN/"AndroidManifest.xml").exists():

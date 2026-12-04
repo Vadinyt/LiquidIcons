@@ -111,6 +111,15 @@ def import_assets(base):
             if not COMPONENT.fullmatch("ComponentInfo{" + component + "}"):
                 raise ValueError(component)
             mappings[component] = (key, entry["evidence"])
+    # Some launchers select the first mapped activity for a package.
+    # Preserve the verified ChatGPT activity keys but use a consistent glyph.
+    for component in list(mappings):
+        if component.startswith("com.openai.chatgpt/"):
+            mappings[component] = ("chatgpt", "lawnicons pinned activity; LiquidIcons 1.1 package-consistent artwork")
+    mappings["app.valenced/com.discord.main.Main"] = ("discord", "Previously verified Valenced client activity; Discord client artwork")
+    for component, (key, _) in mappings.items():
+        if key not in catalog:
+            raise ValueError(f"Unresolved mapping: {component} -> {key}")
     export_json(ROOT / "data/glyphs.json", catalog)
     export_json(ROOT / "data/components.json", dict(sorted(mappings.items())))
     export_json(ROOT / "data/upstream.json", UPSTREAM)
