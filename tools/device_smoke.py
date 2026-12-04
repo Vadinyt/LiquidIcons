@@ -6,6 +6,7 @@ from fixture import install, install_apk
 from pathlib import Path
 import re
 import subprocess
+import sys
 import time
 import xml.etree.ElementTree as ET
 
@@ -46,6 +47,55 @@ def exported(pattern):
     if not found: raise RuntimeError("Missing document: "+pattern)
     return adb("exec-out","cat",found[0],binary=True)
 
+
+def launch_candidate(package):
+    component = package + "/.MainActivity"
+    deadline = time.monotonic() + 120
+    last = ""
+    while time.monotonic() < deadline:
+        try:
+            resolve = subprocess.run(
+                ["adb", "shell", "cmd", "package", "resolve-activity", "--brief", "-n", component],
+                capture_output=True, text=True, timeout=20
+            )
+            if resolve.returncode == 0 and component in resolve.stdout:
+                start = subprocess.run(
+                    ["adb", "shell", "am", "start", "-W", "-n", component],
+                    capture_output=True, text=True, timeout=45
+                )
+                last = start.stdout + start.stderr
+                print(last, flush=True)
+                if start.returncode == 0 and "Error:" not in last and "Error type" not in last and "Exception" not in last:
+                    return
+            else:
+                last = resolve.stdout + resolve.stderr
+                print("Activity not ready:", last, flush=True)
+        except subprocess.TimeoutExpired as exc:
+            last = str(exc)
+            print(last, flush=True)
+        time.sleep(5)
+    raise RuntimeError("Unable to start candidate: " + last)
+
+def diagnostics(exc_type, exc_value, traceback):
+    sys.__excepthook__(exc_type, exc_value, traceback)
+    evidence = Path("evidence")
+    evidence.mkdir(exist_ok=True)
+    for name, args in (
+        ("logcat.txt", ("logcat", "-d", "-t", "1500")),
+        ("crash.txt", ("logcat", "-b", "crash", "-d")),
+        ("activity.txt", ("shell", "dumpsys", "activity", "activities")),
+        ("package.txt", ("shell", "dumpsys", "package", "io.github.vadinyt.liquidicons")),
+        ("screen.png", ("exec-out", "screencap", "-p")),
+    ):
+        try:
+            (evidence / name).write_bytes(adb(*args, binary=True))
+        except Exception as error:
+            print("Diagnostic failed:", name, error, flush=True)
+    if (evidence / "crash.txt").exists():
+        print((evidence / "crash.txt").read_text(errors="replace")[-12000:], flush=True)
+
+sys.excepthook = diagnostics
+
 pkg="io.github.vadinyt.liquidicons"
 dist=Path("dist")
 apk=next(dist.glob("*.apk"))
@@ -56,7 +106,7 @@ adb("shell","wm","size","1080x2340")
 adb("shell","wm","density","450")
 adb("shell","input","keyevent","KEYCODE_WAKEUP")
 adb("shell","wm","dismiss-keyguard")
-adb("shell","am","start","-W","-n",pkg+"/.MainActivity")
+launch_candidate(pkg)
 text("Browse icons")
 tap(text("Browse icons"))
 tap(find(lambda n:n.get("class")=="android.widget.EditText"))
