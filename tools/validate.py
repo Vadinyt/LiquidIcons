@@ -23,7 +23,8 @@ def validate():
         with Image.open(p) as raw:
             require(raw.size==(144,144),name)
             tile=raw.convert("RGBA")
-            require(tile.getpixel((0,0))[3]==0 and tile.getpixel((24,36))[3]<100,name+" alpha")
+            require(all(tile.getpixel(pt)[3]==0 for pt in ((0,0),(0,143),(143,0),(143,143))),name+" corner alpha")
+            require(all(tile.getpixel(pt)[3]<25 for pt in ((18,72),(125,72),(72,18),(72,125))),name+" clear face outside glyph bounds")
             require(tile.getchannel("A").getextrema()[1]>=245,name+" glyph")
             digest=hashlib.sha256(tile.tobytes()).digest()
             require(digest not in digests,name+" duplicate pixels")
@@ -39,6 +40,12 @@ def validate():
     aliases=json.loads((ROOT/"data/render-report.json").read_text())["aliases"]
     for key, slug in verified.items():
         require(components.get(key)=="li_"+aliases.get(slug,slug), "Verified component missing or incorrect: "+key)
+    baseline=ROOT/"data/visual-baseline.json"
+    if baseline.exists():
+        previous=json.loads(baseline.read_text())
+        keys=sorted("ComponentInfo{"+key+"}" for key in components)
+        require(hashlib.sha256("\n".join(keys).encode()).hexdigest()==previous["component_keys_sha256"],"v1.2.0 component key regression")
+        require(len(verified)==previous["verified_count"],"Verified component count changed")
     counts=json.loads((ASSETS/"counts.json").read_text())
     require(counts==dict(unique_icons=len(icons),packages=len({c.split("/")[0] for c in components}),components=len(components)),"Counts")
     for f in ("appfilter.xml","drawable.xml"):

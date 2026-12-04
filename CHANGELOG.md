@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0
+
+- Reduced non-glyph center alpha by 85% on the 144 px glass plate; removed broad glint and introduced a directional three-layer optical rim.
+- Symmetric squircle, bounded area/perimeter-aware optical scaling and reduced glyph shadow.
+- Retrained the shared 256-entry palette against compositing errors over black and white.
+- Refined 22 original custom SVGs and aligned native monochrome exports with the updated placement model.
+- Added complete component-set regression validation, full PNG audit and reproducible before/after comparisons.
+- Preserves 20,629 mappings, 13,052 packages and emulator-free release validation.
+- Static assets do not perform live refraction; Theme Park/One UI Home compositing is outside the pack’s control. New physical-device validation remains pending.
+
 ## 1.2.0
 
 - Added 32 exact launcher component mappings from a compatibility report, including alternate Discord launcher alias, RCKeyboard, MAWAQIT, Calculator, Clock, Smart Switch, and customization apps.

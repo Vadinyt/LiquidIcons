@@ -38,3 +38,7 @@ New original glyphs under art/curated/original/custom_*.svg are licensed GPL-3.0
 ## Version 1.2.0 mappings
 
 The exact app components in art/verified_components.json were observed using Android's launchable-activity query in a compatibility report. Only app identifiers and icon slugs are retained, not an uploaded device inventory. Five additional original symbols are GPL-3.0-only. Existing source licensing and provenance are unchanged.
+
+## Version 1.3.0 original refinements
+
+22 existing project-original SVGs were revised as geometric interpretations, not proprietary logo extractions. Existing GPL-3.0-only licensing, upstream pins and component evidence remain unchanged. No new upstream glyphs were imported.

@@ -51,7 +51,20 @@ def glyph_placement(entry, size):
     density = np.asarray(alpha).mean() / 255
     if density > .974:
         raise ValueError("solid rectangular mark")
-    scale = size * (.582 if density < .65 else .548) / max(alpha.size)
+    # Estimate stroke width by the area-to-perimeter ratio at a fixed
+    # analysis resolution. Bounded scaling preserves original cutouts.
+    binary = np.pad(np.asarray(alpha) >= 128, 1)
+    perimeter = (np.count_nonzero(binary[1:] != binary[:-1]) +
+                 np.count_nonzero(binary[:,1:] != binary[:,:-1]))
+    relative_stroke = 2 * np.count_nonzero(binary) / max(1, perimeter) / max(alpha.size)
+    aspect = min(alpha.size) / max(alpha.size)
+    extent = .582 * (max(density, .12) / .42) ** (-.16)
+    if relative_stroke < .035 and density < .48:
+        extent *= 1.035
+    if aspect < .55:
+        extent *= 1.045
+    extent = float(np.clip(extent, .535, .64))
+    scale = size * extent / max(alpha.size)
     alpha = alpha.resize((max(1, round(alpha.width * scale)), max(1, round(alpha.height * scale))), RESAMPLE)
     peak = alpha.getextrema()[1]
     if peak < 64: raise ValueError("undersized low-contrast mark")
@@ -59,8 +72,8 @@ def glyph_placement(entry, size):
     weights = np.asarray(alpha, dtype=float)
     cx = float(np.average(np.arange(alpha.width), weights=weights.sum(axis=0)))
     cy = float(np.average(np.arange(alpha.height), weights=weights.sum(axis=1)))
-    dx = np.clip((alpha.width / 2 - .5 - cx) * .28, -size*.021, size*.021)
-    dy = np.clip((alpha.height / 2 - .5 - cy) * .28, -size*.021, size*.021)
+    dx = np.clip((alpha.width / 2 - .5 - cx) * .33, -size*.018, size*.018)
+    dy = np.clip((alpha.height / 2 - .5 - cy) * .33, -size*.018, size*.018)
     pos = (round((size-alpha.width)/2 + dx), round((size-alpha.height)/2 + dy))
     return alpha, pos, bounds, mask_type
 
@@ -74,8 +87,8 @@ def compose(entry, size):
     mask = Image.new("L", plate.size)
     mask.paste(alpha, pos)
     shadow = Image.new("RGBA", plate.size)
-    shifted = ImageChops.offset(mask, 0, max(1, round(size*.006))).filter(ImageFilter.GaussianBlur(size*.010))
-    shadow.putalpha(shifted.point(lambda a: round(a*.52)))
+    shifted = ImageChops.offset(mask, 0, max(1, round(size*.006))).filter(ImageFilter.GaussianBlur(size*.008))
+    shadow.putalpha(shifted.point(lambda a: round(a*.36)))
     plate.alpha_composite(shadow)
     ink = Image.new("RGBA", plate.size, (255,255,255,255))
     ink.putalpha(mask)

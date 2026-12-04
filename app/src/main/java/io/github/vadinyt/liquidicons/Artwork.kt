@@ -12,6 +12,7 @@ import android.widget.ImageView
 import java.util.concurrent.Executors
 import java.util.concurrent.Future
 import kotlin.math.max
+import kotlin.math.pow
 import kotlin.math.roundToInt
 
 internal class Artwork(private val context: Context) {
@@ -70,14 +71,36 @@ internal class Artwork(private val context: Context) {
         }
         if (right < left || bottom < top) return null
         val crop=Rect(left,top,right+1,bottom+1)
-        val scale=82f/max(crop.width(),crop.height())
+        var ink=0.0; var sumX=0.0; var sumY=0.0; var area=0; var perimeter=0
+        for (y in crop.top until crop.bottom) for (x in crop.left until crop.right) {
+            val a=Color.alpha(pixels[y*w+x])/255.0
+            ink+=a; sumX+=(x-crop.left)*a; sumY+=(y-crop.top)*a
+            if (a>=.5) {
+                area++
+                if (x==crop.left || Color.alpha(pixels[y*w+x-1])<128) perimeter++
+                if (x==crop.right-1 || Color.alpha(pixels[y*w+x+1])<128) perimeter++
+                if (y==crop.top || Color.alpha(pixels[(y-1)*w+x])<128) perimeter++
+                if (y==crop.bottom-1 || Color.alpha(pixels[(y+1)*w+x])<128) perimeter++
+            }
+        }
+        val longest=max(crop.width(),crop.height())
+        val density=ink/(crop.width()*crop.height())
+        if (density>.974 || ink<=0) return null
+        val aspect=minOf(crop.width(),crop.height()).toDouble()/longest
+        val relativeStroke=2.0*area/max(1,perimeter)/longest
+        var extent=.582*(max(density,.12)/.42).pow(-.16)
+        if (relativeStroke<.035 && density<.48) extent*=1.035
+        if (aspect<.55) extent*=1.045
+        val scale=(144*extent.coerceIn(.535,.64)/longest).toFloat()
+        val dx=(((crop.width()-1)/2.0-sumX/ink)*scale*.33).coerceIn(-144*.018,144*.018).toFloat()
+        val dy=(((crop.height()-1)/2.0-sumY/ink)*scale*.33).coerceIn(-144*.018,144*.018).toFloat()
         val halfW=crop.width()*scale/2
         val halfH=crop.height()*scale/2
         val output=BitmapFactory.decodeResource(context.resources,R.drawable.glass_plate).copy(Bitmap.Config.ARGB_8888,true)
         val canvas=Canvas(output)
         val paint=Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
-        val dst=RectF(72-halfW,72-halfH,72+halfW,72+halfH)
-        paint.colorFilter=PorterDuffColorFilter(0x70000000,PorterDuff.Mode.SRC_IN)
+        val dst=RectF(72-halfW+dx,72-halfH+dy,72+halfW+dx,72+halfH+dy)
+        paint.colorFilter=PorterDuffColorFilter(0x5C000000,PorterDuff.Mode.SRC_IN)
         canvas.save(); canvas.translate(0f,1f); canvas.drawBitmap(mark,crop,dst,paint); canvas.restore()
         paint.colorFilter=null
         canvas.drawBitmap(mark,crop,dst,paint)

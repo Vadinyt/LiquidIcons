@@ -30,12 +30,27 @@ jobs:
           cp .cache/upstream/lawnicons/gradle/wrapper/gradle-wrapper.jar gradle/wrapper/
           cp .cache/upstream/lawnicons/gradlew .cache/upstream/lawnicons/gradlew.bat .
           chmod +x gradlew
+      - name: Capture v1.2.0 baseline pixels
+        run: |
+          git fetch --depth 1 origin 24138b4df5149945feefb1dc34aa3287a9e48e9a
+          mkdir -p .cache/baseline
+          git archive FETCH_HEAD app/src/main/res/drawable-nodpi data/render-report.json | tar -x -C .cache/baseline
       - name: Render sample and full collection
         run: |
           python tools/generate.py --sample
           python tools/generate.py
           python tools/sync_notices.py
           python tools/validate.py
+          python tools/visual_audit.py --baseline .cache/baseline/app/src/main/res/drawable-nodpi --baseline-aliases .cache/baseline/data/render-report.json
+          python - <<'PYTHON'
+          import json, pathlib
+          p=pathlib.Path('.')
+          aliases=json.loads((p/'data/render-report.json').read_text())['aliases']
+          for f in (p/'.cache/sample').glob('li_*.png'):
+              slug=f.stem[3:]
+              target=p/'app/src/main/res/drawable-nodpi'/('li_'+aliases.get(slug,slug)+'.png')
+              assert f.read_bytes()==target.read_bytes(), slug
+          PYTHON
       - name: Commit reproducible inputs and results
         run: |
           git config user.name "github-actions[bot]"
