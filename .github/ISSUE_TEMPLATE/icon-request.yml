@@ -1,0 +1,25 @@
+name: Icon request
+description: Request an app icon or a verified component mapping
+title: "Icon request — "
+body:
+  - type: input
+    id: app
+    attributes:
+      label: Application name
+    validations:
+      required: true
+  - type: input
+    id: component
+    attributes:
+      label: Package and launchable activity
+      description: Copy the component from the local request. Review it before posting.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public application page or source repository
+  - type: textarea
+    id: context
+    attributes:
+      label: Existing matching icon, regional variant or licensed artwork

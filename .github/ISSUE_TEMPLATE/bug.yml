@@ -1,0 +1,16 @@
+name: Bug report
+description: Report a dashboard, artwork or launcher compatibility problem
+title: "Bug — "
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: LiquidIcons version, Android version and launcher
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce, expected result and actual result
+    validations:
+      required: true
