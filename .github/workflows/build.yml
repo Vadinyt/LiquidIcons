@@ -57,6 +57,10 @@ jobs:
     needs: build
     runs-on: ubuntu-24.04
     timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        api: ['36', '37.0']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -75,7 +79,7 @@ jobs:
       - name: Exercise install, search, manual export, coverage and guide
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: '37.0'
+          api-level: ${{ matrix.api }}
           target: google_apis
           arch: x86_64
           profile: pixel_6
@@ -84,11 +88,12 @@ jobs:
           heap-size: 512M
           cores: 4
           disable-animations: true
+          emulator-options: -no-window -gpu swiftshader -feature -Vulkan -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
           script: python3 tools/device_smoke.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: emulator-evidence
+          name: emulator-evidence-${{ matrix.api }}
           path: evidence/
           if-no-files-found: warn
   publish:
