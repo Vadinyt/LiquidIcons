@@ -80,6 +80,9 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disk-size: 6G
+          ram-size: 4096M
+          heap-size: 512M
+          cores: 4
           disable-animations: true
           script: python3 tools/device_smoke.py
       - uses: actions/upload-artifact@v4
