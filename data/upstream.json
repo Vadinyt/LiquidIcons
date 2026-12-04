@@ -1,0 +1,14 @@
+{
+ "lawnicons": [
+  "LawnchairLauncher/lawnicons",
+  "eca359be1f5e11c3293fff4bff7529493e5a50f7"
+ ],
+ "frost": [
+  "dkanada/frost",
+  "bbfbe76f224feea565cb5b0f26a91e992ad8c77e"
+ ],
+ "phosphor": [
+  "phosphor-icons/core",
+  "2b75f3ad12b420c9504ef05df8d2564a28f8500e"
+ ]
+}
