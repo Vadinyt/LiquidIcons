@@ -1,27 +1,55 @@
 name: Regenerate icon assets
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       publish:
         description: Run release validation after regenerated assets are committed
         type: boolean
-        default: false
+        default: true
 permissions:
   contents: write
   actions: write
+concurrency:
+  group: liquidicons-assets-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   regenerate:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Determine whether to regenerate assets
+        id: route
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          regenerate=true
+          if [[ "$EVENT" == push ]]; then
+            latest=$(gh release view --json tagName --jq .tagName)
+            git fetch --depth 1 origin "refs/tags/$latest"
+            if git diff --quiet FETCH_HEAD HEAD -- art/ data/glyphs.json data/components.json data/upstream.json data/visual-baseline.json tools/generate.py tools/encoding.py tools/master.py tools/import_sources.py tools/requirements.txt tools/train_palette.py tools/visual_audit.py tools/sync_notices.py; then
+              regenerate=false
+            fi
+          fi
+          echo "regenerate=$regenerate" >> "$GITHUB_OUTPUT"
+          echo "Regeneration required: $regenerate"
       - uses: actions/setup-python@v5
+        if: steps.route.outputs.regenerate == 'true'
         with:
           python-version: '3.12'
-      - run: pip install -r tools/requirements.txt
+      - name: Install rendering dependencies
+        if: steps.route.outputs.regenerate == 'true'
+        run: pip install -r tools/requirements.txt
       - name: Fetch pinned upstream artwork
+        if: steps.route.outputs.regenerate == 'true'
         run: python tools/import_sources.py
       - name: Restore distribution inputs
+        if: steps.route.outputs.regenerate == 'true'
         shell: bash
         run: |
           set -eu
@@ -31,11 +59,13 @@ jobs:
           cp .cache/upstream/lawnicons/gradlew .cache/upstream/lawnicons/gradlew.bat .
           chmod +x gradlew
       - name: Capture v1.2.0 baseline pixels
+        if: steps.route.outputs.regenerate == 'true'
         run: |
           git fetch --depth 1 origin 24138b4df5149945feefb1dc34aa3287a9e48e9a
           mkdir -p .cache/baseline
           git archive FETCH_HEAD app/src/main/res/drawable-nodpi data/render-report.json | tar -x -C .cache/baseline
       - name: Render sample and full collection
+        if: steps.route.outputs.regenerate == 'true'
         run: |
           python tools/generate.py --sample
           python tools/generate.py
@@ -52,6 +82,7 @@ jobs:
               assert f.read_bytes()==target.read_bytes(), slug
           PYTHON
       - name: Commit reproducible inputs and results
+        if: steps.route.outputs.regenerate == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -60,8 +91,17 @@ jobs:
             git commit -m "Regenerate licensed glyphs, verified mappings and production icons"
             git push origin HEAD:"${GITHUB_REF_NAME}"
           fi
-      - name: Dispatch release validation for regenerated commit
-        if: inputs.publish && github.ref == 'refs/heads/main'
+      - name: Dispatch automatic build and release validation
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.publish)
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run build.yml --ref main -f publish=true
+        shell: bash
+        run: |
+          set -euo pipefail
+          expected=$(git rev-parse HEAD)
+          remote=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [[ "$expected" != "$remote" ]]; then
+            echo 'Main advanced; its newer workflow will handle publication.'
+            exit 0
+          fi
+          gh workflow run build.yml --ref main -f publish=true -f expected_sha="$expected"

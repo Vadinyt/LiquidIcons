@@ -6,18 +6,37 @@ on:
       publish:
         description: Publish the verified version to GitHub Releases
         type: boolean
-        default: false
+        default: true
+      expected_sha:
+        description: Expected main commit (set by the automatic pipeline)
+        type: string
+        required: false
+        default: ''
 permissions:
   contents: read
+concurrency:
+  group: liquidicons-build-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
+    outputs:
+      publish: ${{ steps.plan.outputs.publish }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check release version and publication eligibility
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REQUESTED: ${{ github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' }}
+          EXPECTED_SHA: ${{ inputs.expected_sha || '' }}
+        run: |
+          python tools/release_plan.py --self-test
+          python tools/release_plan.py
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -37,8 +56,8 @@ jobs:
         run: ./gradlew :app:testDebugUnitTest :app:lintRelease :app:assembleRelease --stacktrace
       - name: Sign and inspect the candidate
         env:
-          PUBLISH_RELEASE: ${{ github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' }}
-          LIQUIDICONS_RELEASE: ${{ github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' && secrets.LIQUIDICONS_RELEASE || '' }}
+          PUBLISH_RELEASE: ${{ steps.plan.outputs.publish == 'true' }}
+          LIQUIDICONS_RELEASE: ${{ steps.plan.outputs.publish == 'true' && secrets.LIQUIDICONS_RELEASE || '' }}
         run: python tools/sign_apk.py
       - uses: actions/upload-artifact@v4
         with:
@@ -55,21 +74,39 @@ jobs:
             app/build/test-results/testDebugUnitTest/
   publish:
     needs: build
-    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
+    if: needs.build.outputs.publish == 'true' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - name: Recheck release and main commit before publication
+        id: recheck
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REQUESTED: 'true'
+          EXPECTED_SHA: ${{ github.sha }}
+          CHECK_MAIN: 'true'
+        run: python3 tools/release_plan.py
       - uses: actions/download-artifact@v4
+        if: steps.recheck.outputs.publish == 'true'
         with:
           name: verified-apk
           path: dist
       - name: Publish verified release
+        if: steps.recheck.outputs.publish == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
           cd dist
           sha256sum -c SHA256SUMS
           version=$(jq -r '.version' release.json)
+          remote=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [[ "$remote" != "$GITHUB_SHA" ]]; then
+            echo 'Main advanced; skipping obsolete publication.'
+            exit 0
+          fi
           gh release create "v$version" --target "$GITHUB_SHA" --title "LiquidIcons $version" --notes-file ../CHANGELOG.md LiquidIcons-*.apk SHA256SUMS signature.txt release.json
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/v$version" > "$RUNNER_TEMP/published-release.json"
+          python3 ../tools/release_plan.py --verify "$RUNNER_TEMP/published-release.json" --dist .
