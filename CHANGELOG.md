@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.0.1
+
+- Refined four requested glyphs: Samsung Phone, Samsung Gallery, KernelSU and DirtyFrag.
+- Dedicated Samsung and KernelSU mappings preserve other apps using the generic symbols.
+- Existing Liquid Clear optics and component keys remain unchanged.
+- Actual candidate PNGs were compared at 96 and 48 px and passed alpha checks.
+
 ## 2.0.0
 
 - Liquid Clear Glass Studio: per-icon optical controls, before/after comparison, local wallpaper selection, optional preview blur (Android 12+), native-size samples and 144/256/512 px exports.

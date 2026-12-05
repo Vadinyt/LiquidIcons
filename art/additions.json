@@ -314,7 +314,7 @@
     "label": "DirtyFrag",
     "path": "art/curated/original/custom_dirtyfrag.svg",
     "license": "GPL-3.0-only",
-    "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
+    "evidence": "Original segmented globe with geometric fragments, no proprietary artwork imported. Existing verified MAIN/LAUNCHER component preserved.",
     "components": [
       "df.root/df.root.MainActivity"
     ]
@@ -326,6 +326,36 @@
     "evidence": "Original geometric radial symbol, not extracted application artwork. Exact package and activity provided by LiquidIcons icon-request export.",
     "components": [
       "com.anthropic.claude/com.anthropic.claude.mainactivity.MainActivity"
+    ]
+  },
+  "samsung_phone_refined": {
+    "label": "Samsung Phone",
+    "path": "art/curated/original/samsung_phone_refined.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original rounded handset outline; dedicated Samsung Phone glyph. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied.",
+    "components": [
+      "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity"
+    ]
+  },
+  "samsung_gallery_refined": {
+    "label": "Samsung Gallery",
+    "path": "art/curated/original/samsung_gallery_refined.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original six-petal flower with separated petals. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied.",
+    "components": [
+      "com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity",
+      "com.sec.android.gallery3d/com.sec.android.gallery3d.app.Gallery",
+      "com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity",
+      "com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity"
+    ]
+  },
+  "custom_kernelsu": {
+    "label": "KernelSU",
+    "path": "art/curated/original/custom_kernelsu.svg",
+    "license": "GPL-3.0-only",
+    "evidence": "Original microchip with K monogram. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied.",
+    "components": [
+      "me.weishu.kernelsu/me.weishu.kernelsu.ui.MainActivity"
     ]
   }
 }

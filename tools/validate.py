@@ -38,6 +38,9 @@ def validate():
         components[key]=name
     verified=json.loads((ROOT/"art/verified_components.json").read_text())
     aliases=json.loads((ROOT/"data/render-report.json").read_text())["aliases"]
+    for key, name in components.items():
+        slug=source[key][0]
+        require(name=="li_"+aliases.get(slug,slug),"Incorrect generated mapping: "+key)
     for key, slug in verified.items():
         require(components.get(key)=="li_"+aliases.get(slug,slug), "Verified component missing or incorrect: "+key)
     baseline=ROOT/"data/visual-baseline.json"

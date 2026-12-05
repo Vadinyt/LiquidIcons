@@ -46,3 +46,7 @@ The exact app components in art/verified_components.json were observed using And
 ## Version 1.3.1
 
 Claude uses an original GPL-3.0-only radial glyph. The icon-request export provided the package and activity; its proprietary preview bitmap is not redistributed.
+
+## Version 2.0.1
+
+Four project-original glyphs (Samsung Phone, Samsung Gallery, KernelSU and DirtyFrag) use GPL-3.0-only. Dedicated mappings reuse existing launcher keys from the pinned catalog; no extracted proprietary assets were distributed. Other mappings and upstream artwork are unchanged.
