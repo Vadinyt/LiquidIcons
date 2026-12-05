@@ -70479,8 +70479,8 @@
   "label": "DirtyFrag",
   "path": "art/curated/original/custom_dirtyfrag.svg",
   "license": "GPL-3.0-only",
-  "evidence": "Original LiquidIcons glyph, no proprietary artwork imported. Exact MAIN/LAUNCHER component observed through Android package visibility in a device compatibility report.",
-  "sha256": "1e18684a1bc92c74ac00623e03671bcc79f80a79b7fa7c5b96b640bf58b231ba"
+  "evidence": "Original segmented globe with geometric fragments, no proprietary artwork imported. Existing verified MAIN/LAUNCHER component preserved.",
+  "sha256": "d59c649b60252eaf287f9f9395562b4fdc852fce2da2e940354b40754ecbb32c"
  },
  "custom_claude": {
   "label": "Claude",
@@ -70488,5 +70488,26 @@
   "license": "GPL-3.0-only",
   "evidence": "Original geometric radial symbol, not extracted application artwork. Exact package and activity provided by LiquidIcons icon-request export.",
   "sha256": "88bf370711d3cd85e7c8eae14da4ee143e3cf081686200556820100f0e417d34"
+ },
+ "samsung_phone_refined": {
+  "label": "Samsung Phone",
+  "path": "art/curated/original/samsung_phone_refined.svg",
+  "license": "GPL-3.0-only",
+  "evidence": "Original rounded handset outline; dedicated Samsung Phone glyph. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied.",
+  "sha256": "8c14231677b8d5906b982964db10810b26fdee7953c11856fd52423b95d81ac6"
+ },
+ "samsung_gallery_refined": {
+  "label": "Samsung Gallery",
+  "path": "art/curated/original/samsung_gallery_refined.svg",
+  "license": "GPL-3.0-only",
+  "evidence": "Original six-petal flower with separated petals. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied.",
+  "sha256": "dd2b74d68f36fea0172332820b22313b81d85005150a9b390c29701c1d1d3424"
+ },
+ "custom_kernelsu": {
+  "label": "KernelSU",
+  "path": "art/curated/original/custom_kernelsu.svg",
+  "license": "GPL-3.0-only",
+  "evidence": "Original microchip with K monogram. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied.",
+  "sha256": "5dc5aa7f10d3646f0a912530ff5eba0856cef6152e79b9c389abee833c6c13b8"
  }
 }

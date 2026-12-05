@@ -10958,7 +10958,7 @@
   <item component="ComponentInfo{com.samsung.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="li_samsung_contacts" />
   <item component="ComponentInfo{com.samsung.android.contacts/com.android.dialer.DialtactsActivity}" drawable="li_samsung_contacts" />
   <item component="ComponentInfo{com.samsung.android.contacts/com.samsung.android.contacts.contactslist.PeopleActivity}" drawable="li_samsung_contacts" />
-  <item component="ComponentInfo{com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity}" drawable="li_generic_dialer" />
+  <item component="ComponentInfo{com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity}" drawable="li_samsung_phone_refined" />
   <item component="ComponentInfo{com.samsung.android.displayassistant/com.samsung.android.displayassistant.presentation.ui.main.DisplayAssistantMainActivity}" drawable="li_samsung_display_assistant" />
   <item component="ComponentInfo{com.samsung.android.email.provider/com.samsung.android.email.ui.activity.MessageListXL}" drawable="li_samsung_email" />
   <item component="ComponentInfo{com.samsung.android.fast/com.samsung.android.fast.DefaultActivity}" drawable="li_samsung_secure_wi_fi" />
@@ -11180,10 +11180,10 @@
   <item component="ComponentInfo{com.sec.android.daemonapp/com.samsung.android.weather.app.AppLauncherActivity}" drawable="li_samsung_weather" />
   <item component="ComponentInfo{com.sec.android.daemonapp/com.sec.android.daemonapp.app.MainActivity}" drawable="li_samsung_weather" />
   <item component="ComponentInfo{com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity}" drawable="li_custom_smart_switch" />
-  <item component="ComponentInfo{com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity}" drawable="li_generic_gallery" />
-  <item component="ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.Gallery}" drawable="li_generic_gallery" />
-  <item component="ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity}" drawable="li_generic_gallery" />
-  <item component="ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity}" drawable="li_generic_gallery" />
+  <item component="ComponentInfo{com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity}" drawable="li_samsung_gallery_refined" />
+  <item component="ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.Gallery}" drawable="li_samsung_gallery_refined" />
+  <item component="ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity}" drawable="li_samsung_gallery_refined" />
+  <item component="ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity}" drawable="li_samsung_gallery_refined" />
   <item component="ComponentInfo{com.sec.android.usb.audio/com.sec.android.usb.audio.ui.MainActivity}" drawable="li_samsung_anc_type_c" />
   <item component="ComponentInfo{com.secodek.nfcemulator/com.secodek.nfcemulator.MainActivity}" drawable="li_nfc_emulator" />
   <item component="ComponentInfo{com.securefilemanager.app/com.securefilemanager.app.activities.MainActivity}" drawable="li_secure_file_manager" />
@@ -17201,7 +17201,7 @@
   <item component="ComponentInfo{me.tylerbwong.stack/me.tylerbwong.stack.ui.MainActivity}" drawable="li_stack_for_stack_overflow" />
   <item component="ComponentInfo{me.versteege.thingcounter/me.versteege.thingcounter.activity.MainActivity}" drawable="li_thing_count" />
   <item component="ComponentInfo{me.way_in.proffer/me.way_in.proffer.MainActivity}" drawable="li_way_in" />
-  <item component="ComponentInfo{me.weishu.kernelsu/me.weishu.kernelsu.ui.MainActivity}" drawable="li_kernelsu" />
+  <item component="ComponentInfo{me.weishu.kernelsu/me.weishu.kernelsu.ui.MainActivity}" drawable="li_custom_kernelsu" />
   <item component="ComponentInfo{me.writeily/me.writeily.PromptPinActivity}" drawable="li_frost_writeilypro" />
   <item component="ComponentInfo{me.xizzhu.android.joshua/me.xizzhu.android.joshua.LauncherActivity}" drawable="li_generic_bible" />
   <item component="ComponentInfo{me.yourbay.airfrozen/me.yourbay.airfrozen.main.uimodule.Launcher}" drawable="li_airfrozen" />

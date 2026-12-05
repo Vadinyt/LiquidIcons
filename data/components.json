@@ -43832,8 +43832,8 @@
   "lawnicons"
  ],
  "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity": [
-  "generic_dialer",
-  "lawnicons"
+  "samsung_phone_refined",
+  "Original rounded handset outline; dedicated Samsung Phone glyph. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied."
  ],
  "com.samsung.android.displayassistant/com.samsung.android.displayassistant.presentation.ui.main.DisplayAssistantMainActivity": [
   "samsung_display_assistant",
@@ -44720,20 +44720,20 @@
   "Verified MAIN/LAUNCHER component from compatibility report"
  ],
  "com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity": [
-  "generic_gallery",
-  "lawnicons"
+  "samsung_gallery_refined",
+  "Original six-petal flower with separated petals. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied."
  ],
  "com.sec.android.gallery3d/com.sec.android.gallery3d.app.Gallery": [
-  "generic_gallery",
-  "lawnicons"
+  "samsung_gallery_refined",
+  "Original six-petal flower with separated petals. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied."
  ],
  "com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity": [
-  "generic_gallery",
-  "lawnicons"
+  "samsung_gallery_refined",
+  "Original six-petal flower with separated petals. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied."
  ],
  "com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity": [
-  "generic_gallery",
-  "lawnicons"
+  "samsung_gallery_refined",
+  "Original six-petal flower with separated petals. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied."
  ],
  "com.sec.android.usb.audio/com.sec.android.usb.audio.ui.MainActivity": [
   "samsung_anc_type_c",
@@ -68804,8 +68804,8 @@
   "lawnicons"
  ],
  "me.weishu.kernelsu/me.weishu.kernelsu.ui.MainActivity": [
-  "kernelsu",
-  "lawnicons"
+  "custom_kernelsu",
+  "Original microchip with K monogram. Component keys reused from the existing v2.0.0 catalog; no upstream logo copied."
  ],
  "me.writeily/me.writeily.PromptPinActivity": [
   "frost_writeilypro",

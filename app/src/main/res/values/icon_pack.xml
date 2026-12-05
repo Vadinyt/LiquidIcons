@@ -9905,6 +9905,7 @@
     <item>li_samsung_galaxy_enhance_x</item>
     <item>li_samsung_galaxy_store</item>
     <item>li_samsung_galaxy_themes</item>
+    <item>li_samsung_gallery_refined</item>
     <item>li_samsung_gallery_assistant</item>
     <item>li_samsung_game_launcher</item>
     <item>li_samsung_game_plugins</item>
@@ -9933,6 +9934,7 @@
     <item>li_samsung_o</item>
     <item>li_samsung_pay_mini</item>
     <item>li_samsung_pentastic</item>
+    <item>li_samsung_phone_refined</item>
     <item>li_samsung_private_share</item>
     <item>li_samsung_quick_measure</item>
     <item>li_samsung_region_override</item>
@@ -10033,6 +10035,7 @@
     <item>li_custom_isettings</item>
     <item>li_custom_jbl_headphones</item>
     <item>li_kahoot</item>
+    <item>li_custom_kernelsu</item>
     <item>li_custom_liquidclock</item>
     <item>li_liquidicons</item>
     <item>li_custom_mawaqit</item>
