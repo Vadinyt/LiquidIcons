@@ -4,6 +4,8 @@ import android.content.Context
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
+import android.graphics.drawable.RippleDrawable
+import android.content.res.ColorStateList
 import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
@@ -11,7 +13,7 @@ import android.widget.*
 import kotlin.math.roundToInt
 
 internal const val BG = 0xff101116.toInt()
-internal const val CARD = 0xff1d2029.toInt()
+internal const val CARD = 0xff20232b.toInt()
 internal const val TEXT = 0xfff0f1f8.toInt()
 internal const val MUTED = 0xffb5bbcc.toInt()
 internal const val ACCENT = 0xffbfceff.toInt()
@@ -28,12 +30,23 @@ internal fun Context.surface(color: Int = CARD, radius: Int = 16) = GradientDraw
     cornerRadius = dp(radius).toFloat()
 }
 internal fun Context.column() = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+internal fun Context.glassSurface(color:Int=CARD,radius:Int=18)=GradientDrawable(
+    GradientDrawable.Orientation.TL_BR,intArrayOf(
+        Color.argb(Color.alpha(color),(Color.red(color)+14).coerceAtMost(255),(Color.green(color)+14).coerceAtMost(255),(Color.blue(color)+14).coerceAtMost(255)),color
+    )).apply { cornerRadius=dp(radius).toFloat();setStroke(dp(1),0x39ffffff) }
 internal fun Context.action(title: String, click: () -> Unit) = Button(this).apply {
     text = title
     isAllCaps = false
+    setTextColor(TEXT);textSize=13f
+    minHeight=dp(44);minimumHeight=dp(44)
+    setPadding(dp(7),dp(5),dp(7),dp(5))
+    background=RippleDrawable(ColorStateList.valueOf(0x20ffffff),glassSurface(0xd920232b.toInt(),16),null)
     setOnClickListener { click() }
 }
-internal class IconGrid(private val context: Context, private val art: Artwork) : BaseAdapter() {
+internal class IconGrid(private val context: Context, private val art: Artwork, private val cellSize:Int=54) : BaseAdapter() {
+    var selected=emptySet<String>()
+        set(value){field=value;notifyDataSetChanged()}
+
     var rows = emptyList<Icon>()
         set(value) { field = value; notifyDataSetChanged() }
     override fun getCount() = rows.size
@@ -47,7 +60,7 @@ internal class IconGrid(private val context: Context, private val art: Artwork) 
         val name = label("",12).apply {
             maxLines=1; ellipsize=android.text.TextUtils.TruncateAt.END; gravity=Gravity.CENTER
         }
-        root.addView(image,LinearLayout.LayoutParams(dp(54),dp(54)))
+        root.addView(image,LinearLayout.LayoutParams(dp(cellSize),dp(cellSize)))
         root.addView(name,LinearLayout.LayoutParams(-1,dp(22)))
         return Cell(image,name,root).also { root.tag=it }
     }
@@ -56,6 +69,8 @@ internal class IconGrid(private val context: Context, private val art: Artwork) 
         val icon=rows[position]
         cell.name.text=icon.label
         cell.root.contentDescription=icon.label
+        cell.root.background=if(icon.resource in selected) context.glassSurface(0xff43516b.toInt(),14) else null
+        cell.root.isActivated=icon.resource in selected
         art.bind(cell.image,icon.resource) { art.load(icon) }
         return cell.root
     }

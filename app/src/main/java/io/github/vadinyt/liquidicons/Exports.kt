@@ -52,4 +52,58 @@ internal object Exports {
         }
         return file
     }
+
+    fun json(context:Context, j:JSONObject):File = newFile(context,".json").apply { writeText(j.toString(2),Charsets.UTF_8) }
+    fun batchIcons(context:Context, icons:List<Icon>):File {
+        require(icons.isNotEmpty())
+        val f=newFile(context,".zip")
+        try {
+            ZipOutputStream(f.outputStream().buffered()).use { z->
+                for(icon in icons.distinctBy{it.resource}) {
+                    val id=context.resources.getIdentifier(icon.resource,"drawable",context.packageName)
+                    z.putNextEntry(ZipEntry(icon.resource+".png"))
+                    context.resources.openRawResource(id).use{it.copyTo(z)}
+                    z.closeEntry()
+                }
+            };return f
+        } catch(e:Exception) { f.delete();throw e }
+    }
+    fun batchRequests(context:Context, apps:List<Installed>, art:Artwork):File {
+        require(apps.isNotEmpty())
+        val f=newFile(context,".zip")
+        try {
+            ZipOutputStream(f.outputStream().buffered()).use { z->
+                val rows=JSONArray()
+                for((index,app)in apps.withIndex()){
+                    val name="preview-"+index+".png"
+                    val row=JSONObject().put("name",app.label).put("package",app.component.packageName)
+                        .put("activity",app.component.className).put("preview",name)
+                    val bitmap=runCatching{art.raster(app.info.loadIcon(context.packageManager))}.getOrNull()
+                    if(bitmap!=null){z.putNextEntry(ZipEntry(name));check(bitmap.compress(Bitmap.CompressFormat.PNG,100,z));z.closeEntry()}
+                    else row.put("preview",JSONObject.NULL)
+                    rows.put(row)
+                }
+                z.putNextEntry(ZipEntry("requests.json"));z.write(JSONObject().put("format",1).put("requests",rows).toString(2).toByteArray(Charsets.UTF_8));z.closeEntry()
+            };return f
+        }catch(e:Exception){f.delete();throw e}
+    }
+    fun generated(context:Context, apps:List<Installed>, art:Artwork):File {
+        val f=newFile(context,".zip")
+        try {
+            ZipOutputStream(f.outputStream().buffered()).use { z->
+                val rows=JSONArray();var generated=0
+                for((index,app) in apps.withIndex()){
+                    val b=runCatching{art.monochrome(app)}.getOrNull()
+                    val row=JSONObject().put("name",app.label).put("package",app.component.packageName).put("activity",app.component.className)
+                    if(b!=null){
+                        val filename=app.component.packageName+"-"+index+".png"
+                        z.putNextEntry(ZipEntry(filename));check(b.compress(Bitmap.CompressFormat.PNG,100,z));z.closeEntry()
+                        row.put("file",filename);generated++
+                    }else row.put("file",JSONObject.NULL)
+                    rows.put(row)
+                }
+                z.putNextEntry(ZipEntry("generation.json"));z.write(JSONObject().put("generated",generated).put("activities",rows).toString(2).toByteArray(Charsets.UTF_8));z.closeEntry()
+            };return f
+        }catch(e:Exception){f.delete();throw e}
+    }
 }

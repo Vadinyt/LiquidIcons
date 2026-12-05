@@ -6,8 +6,8 @@ android {
         applicationId = "io.github.vadinyt.liquidicons"
         minSdk = 26
         targetSdk = 37
-        versionCode = 5
-        versionName = "1.3.1"
+        versionCode = 6
+        versionName = "2.0.0"
     }
     buildTypes {
         release { isMinifyEnabled = false; isCrunchPngs = false }
@@ -19,4 +19,7 @@ android {
     }
     lint { abortOnError = true }
 }
-dependencies { testImplementation("junit:junit:4.13.2") }
+dependencies {
+    implementation("com.caverock:androidsvg-aar:1.4")
+    testImplementation("junit:junit:4.13.2")
+}

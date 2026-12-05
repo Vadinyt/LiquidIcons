@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.0
+
+- Liquid Clear Glass Studio: per-icon optical controls, before/after comparison, local wallpaper selection, optional preview blur (Android 12+), native-size samples and 144/256/512 px exports.
+- Local PNG and bounded SVG symbol imports, saved image variants, named presets, preset import/export and settings backups.
+- Favorites, selectable gallery size, package/activity search, multi-selection and ZIP export.
+- Batch missing-icon requests and batch generation from native monochrome adaptive icons on Android 13+.
+- Static four-column installed-app previews, coverage refresh, source transparency diagnostics, Theme Park guide, offline icon history and GitHub/Obtainium entry points.
+- Dark glass-inspired native dashboard surfaces, ripple feedback and lightweight page transitions. No root, new permissions, background service or alternate shipped style.
+- Shipped icons and component mappings remain unchanged. Launcher-side application of individual exports is manual; SVG import supports a local geometric subset only.
+
 ## 1.3.1
 
 - Added a dedicated original Claude glyph and exact verified Android launcher activity mapping.

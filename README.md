@@ -24,6 +24,16 @@ Install the universal APK from [GitHub Releases](https://github.com/Vadinyt/Liqu
 - Export a local JSON component list from Apps for accurate mapping reports; review it before sharing.
 - Read the installation guide, source link and open-source licenses offline. Nothing runs in the background after application.
 
+## Liquid Clear Studio (2.0)
+
+The **Studio** tab edits an individual icon without modifying the bundled pack. Select a catalog icon, a transparent PNG, a local SVG, or an available Android 13+ monochrome layer. Compare the original with the edited PNG; adjust surface, rim, depth, glyph scale and shadow. Export at 144, 256 or 512 px, or save an image variant locally. SVG imports accept a bounded subset of geometric elements; CSS, external resources, scripts, masks, filters and embedded images are rejected. Bundled icon edits recover a mark from the distributed 144 px bitmap, not the original vector. Imported SVGs and the glass surface render at high resolution, but a recovered raster glyph cannot gain new source detail.
+
+Use an explicitly selected wallpaper file for the preview; optional preview blur is local to the app (Android 12+). The four-column preview is a simulation, not a readout of the actual launcher layout. The sampled alpha diagnostic describes the source PNG, not Theme Park's private compositing. Exported images are static and must be applied individually using supported launcher tools.
+
+Save named presets and favorites, export or restore their JSON settings, and save local alternative PNGs. Settings backups do not include imported wallpapers or image variants; export variants separately. Catalog selection and missing requests can be exported as ZIPs. Batch generation reports which apps supply a usable native monochrome layer and which do not. New apps are rescanned in the foreground when opening or returning to Home/Apps.
+
+Update and source-download links open the user's browser (no network permission). Obtainium remains the supported automatic update workflow. Verify the license of any imported artwork before sharing it. Icon history is based on actual tagged picker catalogs, including deduplication changes.
+
 ## Build and reproduce
 
 Use JDK 17, Android SDK Platform 37.0, Build Tools 36.0.0, and the checked-in Gradle wrapper. Normal app builds use committed artwork.

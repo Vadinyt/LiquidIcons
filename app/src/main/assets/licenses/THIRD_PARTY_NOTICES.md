@@ -9,6 +9,7 @@ LiquidIcons is distributed under GPL-3.0-only. Copyright © 2026 LiquidIcons con
 | Phosphor Icons | Copyright © 2023 Phosphor Icons | MIT | Selected filled marks are rendered on the same surface. |
 | Valenced | Valenced contributors | GPL-3.0 | The colored square behind the mark has been removed. The original SVG accompanies the edited source. |
 | AZenith | Copyright © 2025–2026 Zexshia and AZenith contributors | Apache-2.0 | The monochrome Android path data was converted to SVG. Both versions and the upstream notice are included. |
+| AndroidSVG 1.4 | Paul LeBeau / AndroidSVG contributors (https://github.com/BigBadaboom/androidsvg) | Apache-2.0 | Used unmodified for local SVG rendering. |
 | Kotlin standard library | JetBrains and Kotlin contributors | Apache-2.0 | Used by the Android dashboard. |
 | Gradle wrapper | Gradle, Inc. and Gradle contributors | Apache-2.0 | Wrapper scripts and JAR from the pinned Lawnicons checkout, configured for Gradle 9.3.1. |
 | Falcon 9 launching DSCOVR | SpaceX, distributed through scikit-image | Public domain, per scikit-image | The preview sheets crop and, in one sheet, blur this image. It is included only with design sources and previews. |

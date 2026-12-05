@@ -1,0 +1,175 @@
+[
+  {
+    "version": "v1.0.0",
+    "unique": 10024,
+    "added_count": 10024,
+    "removed_count": 0,
+    "added": []
+  },
+  {
+    "version": "v1.1.0",
+    "unique": 10050,
+    "added_count": 26,
+    "removed_count": 0,
+    "added": [
+      {
+        "resource": "li_custom_app_delete_fx",
+        "label": "App Delete FX"
+      },
+      {
+        "resource": "li_custom_bezel_pop",
+        "label": "Bezel Pop"
+      },
+      {
+        "resource": "li_custom_control_center",
+        "label": "Control Center"
+      },
+      {
+        "resource": "li_custom_deliveroo",
+        "label": "Deliveroo"
+      },
+      {
+        "resource": "li_custom_glass_dialer",
+        "label": "Glass Dialer"
+      },
+      {
+        "resource": "li_custom_glass_layer",
+        "label": "Glass Layer"
+      },
+      {
+        "resource": "li_custom_iglass_icons",
+        "label": "iGlass Icons"
+      },
+      {
+        "resource": "li_custom_iisland",
+        "label": "iIsland"
+      },
+      {
+        "resource": "li_custom_ioneui",
+        "label": "iOneUi"
+      },
+      {
+        "resource": "li_custom_ios_status_bar",
+        "label": "iOS 27 Status Bar"
+      },
+      {
+        "resource": "li_custom_ios_volume",
+        "label": "iOSVolume"
+      },
+      {
+        "resource": "li_custom_isettings",
+        "label": "iSettings"
+      },
+      {
+        "resource": "li_custom_jbl_headphones",
+        "label": "JBL Headphones"
+      },
+      {
+        "resource": "li_custom_liquidclock",
+        "label": "LiquidClock"
+      },
+      {
+        "resource": "li_custom_mawaqit",
+        "label": "MAWAQIT"
+      },
+      {
+        "resource": "li_custom_meetube",
+        "label": "MeeTube"
+      },
+      {
+        "resource": "li_custom_mobility",
+        "label": "Mobilité"
+      },
+      {
+        "resource": "li_custom_native_camera",
+        "label": "Native Camera"
+      },
+      {
+        "resource": "li_custom_one_ui_x",
+        "label": "One UI X"
+      },
+      {
+        "resource": "li_custom_papillon",
+        "label": "Papillon"
+      },
+      {
+        "resource": "li_custom_search_pill",
+        "label": "Search Pill"
+      },
+      {
+        "resource": "li_custom_smart_switch",
+        "label": "Smart Switch"
+      },
+      {
+        "resource": "li_custom_soft_restart",
+        "label": "Soft Restart"
+      },
+      {
+        "resource": "li_custom_weather_tile",
+        "label": "Weather Tile"
+      },
+      {
+        "resource": "li_custom_zfont3",
+        "label": "zFont 3"
+      },
+      {
+        "resource": "li_dropsync",
+        "label": "Dropsync"
+      }
+    ]
+  },
+  {
+    "version": "v1.2.0",
+    "unique": 10055,
+    "added_count": 5,
+    "removed_count": 0,
+    "added": [
+      {
+        "resource": "li_custom_defense_plus",
+        "label": "Défense+"
+      },
+      {
+        "resource": "li_custom_dirtyfrag",
+        "label": "DirtyFrag"
+      },
+      {
+        "resource": "li_custom_root_chat",
+        "label": "Root"
+      },
+      {
+        "resource": "li_custom_square",
+        "label": "Square"
+      },
+      {
+        "resource": "li_custom_xapk_installer",
+        "label": "XAPK Installer"
+      }
+    ]
+  },
+  {
+    "version": "v1.3.0",
+    "unique": 10054,
+    "added_count": 0,
+    "removed_count": 1,
+    "added": []
+  },
+  {
+    "version": "v1.3.1",
+    "unique": 10055,
+    "added_count": 1,
+    "removed_count": 0,
+    "added": [
+      {
+        "resource": "li_custom_claude",
+        "label": "Claude"
+      }
+    ]
+  },
+  {
+    "version": "v2.0.0",
+    "unique": 10055,
+    "added_count": 0,
+    "removed_count": 0,
+    "added": []
+  }
+]

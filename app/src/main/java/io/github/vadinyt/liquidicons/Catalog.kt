@@ -12,6 +12,15 @@ data class Icon(val resource: String, val label: String, val group: String)
 data class Installed(val label: String, val component: ComponentName, val info: ResolveInfo, val icon: Icon?)
 
 class Catalog(val icons: List<Icon>, val mappings: Map<String, Icon>) {
+    private val searchable = mappings.entries.groupBy({it.value.resource},{it.key})
+        .mapValues { (_,keys)->keys.joinToString(" ").lowercase(java.util.Locale.ROOT) }
+    fun search(query:String,category:String):List<Icon> {
+        val term=query.trim().lowercase(java.util.Locale.ROOT)
+        return icons.filter { (category=="All" || it.group==category) &&
+            (term.isEmpty() || it.label.lowercase(java.util.Locale.ROOT).contains(term) ||
+             it.resource.contains(term) || searchable[it.resource]?.contains(term)==true) }
+    }
+
     fun scan(context: Context): List<Installed> {
         val pm = context.packageManager
         val main = Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)

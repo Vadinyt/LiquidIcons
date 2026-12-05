@@ -55,6 +55,14 @@ internal class Artwork(private val context: Context) {
         return bitmap
     }
 
+    fun monochromeMark(app: Installed): Bitmap? {
+        if (Build.VERSION.SDK_INT < 33) return null
+        val icon=app.info.loadIcon(context.packageManager) as? AdaptiveIconDrawable ?: return null
+        val mark=icon.monochrome?.mutate() ?: return null
+        mark.setTint(Color.WHITE)
+        return runCatching { StudioRenderer.cropMark(raster(mark,512)) }.getOrNull()
+    }
+
     fun monochrome(app: Installed): Bitmap? {
         if (Build.VERSION.SDK_INT < 33) return null
         val icon = app.info.loadIcon(context.packageManager) as? AdaptiveIconDrawable ?: return null
